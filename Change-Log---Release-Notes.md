@@ -1,3 +1,11 @@
+# 2.0
+
+* **Added Settings pages**
+* Main page for updating config file options from within Log-Hog
+* about for information about Log-Hog and link to it's GitHub repo
+* Update for updating Log-Hog to most recent version
+* **Added update logic to allow for Log-Hog to download files and allows self-updating.** 
+
 # 1.3
 
 * Added Un-pause on focus
