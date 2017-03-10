@@ -1,5 +1,6 @@
 # 2.0
 
+* Changed directory structure
 * **Added Settings pages**
 * Main page for updating config file options from within Log-Hog
 * about for information about Log-Hog and link to it's GitHub repo
