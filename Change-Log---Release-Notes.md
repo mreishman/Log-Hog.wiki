@@ -1,3 +1,10 @@
+### 2.0.1
+
+* Adds check for header redirect
+* Fixed Unpause - on focus (if default paused) Bug
+* Adds remove directory / watch folder button
+
+
 # 2.0
 
 * Changed directory structure
@@ -7,17 +14,17 @@
 * Update for updating Log-Hog to most recent version
 * **Added update logic to allow for Log-Hog to download files and allows self-updating.** 
 
-# 1.3
+## 1.3
 
 * Added Un-pause on focus
 * Dynamic title of page (reflects status of paused & refreshing)
 
-# 1.2
+## 1.2
 
 * Added Refresh button
 
 
-# 1.1
+## 1.1
 
 * Added Pause / Play button
 
