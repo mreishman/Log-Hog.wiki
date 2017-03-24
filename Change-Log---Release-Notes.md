@@ -1,3 +1,26 @@
+### 2.0.2
+
+* Renamed titles for settings pages
+
+* Moved changelog info from update page to separate php file
+
+* File extractor now extracts files other than php, includes:
+
+.css
+
+.html
+
+.js
+
+.png
+
+.jpg
+
+.jpeg
+
+
+* Moved var loading part in update scripts to separate file. 
+
 ### 2.0.1
 
 * Adds check for header redirect
