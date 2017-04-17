@@ -6,6 +6,8 @@
 
 /Core/Template
 
+/Core/Html
+
 /Core/JS
 
 /Core/Img
