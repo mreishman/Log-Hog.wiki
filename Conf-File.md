@@ -9,4 +9,10 @@ The Conf file settings include:
 * autoCheckUpdate [Default true] - Checks for update once per day.
 * developmentTabEnabled [Default false] - just for dev purposes.
 * enableDevBranchDownload [Default false] - for testing purposes, testing out installing of new updates.
+* enableSystemPrefShellOrPhp [Default false] - exp setting to force use of php over shell OR shell over php
+* expSettingsAvail [Default true] - if exp setting are available, depends on if they are
+* truncateLogButtonAll [Default true] - option for main page if truncate button is all or just current log
+* popupSettings [Default all] - setting for if popup warning are viewable
+* flashTitleUpdateLog [Default false] - if title flashes on update
+* popupSettingsCustom [Default array()] - array of popup triggers, true or false if causes popup
 * watchList [Default array()] - What files are being loaded / checked each refresh
