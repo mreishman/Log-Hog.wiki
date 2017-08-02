@@ -1,3 +1,32 @@
+### 2.3.4
+
+<ul>
+				<li>
+					Features
+					<ul>
+						<li>
+						Added a setting to hide / show bottom bar on index page.
+						</li>
+						<li>
+						Added sub menu for main settings page. 
+						</li>
+						<li>
+						Added ability to customise location of status / monitor
+						</li>
+						<li>
+						Added dev setting to change local version number
+						</li>
+						<li>
+						Added ability to download / remove monitor after setup process
+						</li>
+						<li>
+						Added ability to restore to previous version of Log-Hog
+						</li>
+					</ul>
+				</li>
+			</ul>
+
+
 ### 2.3.3
 
 
