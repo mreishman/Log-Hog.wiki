@@ -6,5 +6,5 @@
 
 ### Solution:
 
-1. Copy core/conf/config to local/default/conf
+1. Copy core/conf/config.php to local/default/conf/config.php
 2. rename $defaultConfig to $config
