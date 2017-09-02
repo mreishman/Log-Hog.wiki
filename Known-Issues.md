@@ -1,9 +1,10 @@
-## Error durring setup:
+### Possible setup error:
 
 > Warning: require_once(../../../local/default/conf/config.php): failed to open stream: No such file or directory in /Applications/XAMPP/xamppfiles/htdocs/Log-Hog/core/php/template/upgradeLayout.php on line 18
 
 > Fatal error: require_once(): Failed opening required '../../../local/default/conf/config.php' (include_path='.:/Applications/XAMPP/xamppfiles/lib/php') in /Applications/XAMPP/xamppfiles/htdocs/Log-Hog/core/php/template/upgradeLayout.php on line 18
 
+### Solution:
 
 1. Copy core/conf/config to local/default/conf
 2. rename $defaultConfig to $config
