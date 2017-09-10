@@ -1,4 +1,4 @@
-### Possible setup error in 2.3.5 (Fixed in 2.3.5b):
+### Possible setup error in 2.3.5 (Fixed in v2.3e):
 
 > Warning: require_once(../../../local/default/conf/config.php): failed to open stream: No such file or directory in /Applications/XAMPP/xamppfiles/htdocs/Log-Hog/core/php/template/upgradeLayout.php on line 18
 
