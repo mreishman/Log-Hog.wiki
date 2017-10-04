@@ -1,4 +1,32 @@
- # 3.0
+
+### 3.0.1
+<ul>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed bug with settings for top
+						</li>
+						<li>
+							Fixed popup bug with updater
+						</li>
+						<li>
+							Fixed rightclick menu bug
+						</li>
+						<li>
+							Fixed restore popup
+						</li>
+						<li>
+							Fixed some bugs with settings pages
+						</li>
+					</ul>
+				</li>
+			</ul>
+		 
+
+
+
+# 3.0
 
 
 <ul>
