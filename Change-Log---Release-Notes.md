@@ -1,3 +1,22 @@
+### 3.0.2
+
+<ul>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed bug with updating css / js
+						</li>
+						<li>
+							Added feedback popup for errors for beta branch users
+						</li>
+						<li>
+							Fixed some image issues
+						</li>
+					</ul>
+				</li>
+			</ul>
+
 
 ### 3.0.1
 <ul>
