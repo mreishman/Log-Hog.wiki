@@ -13,6 +13,9 @@
 						<li>
 							Fixed some style issues with right click menu
 						</li>
+<li>
+							Fixed issue with check for update link not working correctly on index page
+						</li>
 					</ul>
 				</li>
 			</ul>
