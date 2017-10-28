@@ -1,3 +1,31 @@
+### 3.0.4
+
+<ul>
+				<li>
+					Features
+					<ul>
+						<li>
+							Seperated options for main font color and log font color
+						</li>
+					</ul>
+				</li>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed issues with setup process
+						</li>
+						<li>
+							Fixed some css issues
+						</li>
+						<li>
+							Small text changes to update page
+						</li>
+					</ul>
+				</li>
+			</ul>
+
+
 ### 3.0.3
 
 <ul>
