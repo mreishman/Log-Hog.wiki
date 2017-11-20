@@ -1,4 +1,3 @@
-# Files:
 
 /Core
 
@@ -14,6 +13,8 @@
 
 /Core/Php
 
+/Core/Themes/
+
 /Conf
 
 /Local
@@ -24,13 +25,10 @@
 
 /Update
 
-
-# Site:
-
-Index
-
-Settings 
-
 /Settings
 
 /Settings/Update 
+
+/Restore
+
+
