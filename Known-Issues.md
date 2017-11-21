@@ -1,4 +1,4 @@
-### Possible setup error in 3.X (Fixed in 3.3)
+### Possible setup error in 3.0 / 3.1 Beta 4 / 3.2 Alpha 4 (Fixed in 3.1 Beta 5 / 3.2 Beta)
 
 > Javascript errors when adding / removing lines in watchlist
 
