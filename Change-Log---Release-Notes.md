@@ -30,6 +30,18 @@
 				</li>
 			</ul>
 
+### 3.1.2
+<ul>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Changed redirects for upgrade files. 
+						</li>
+					</ul>
+				</li>
+			</ul>
+
 ### 3.1.1
 <ul>
 				<li>
