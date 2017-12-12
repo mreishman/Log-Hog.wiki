@@ -1,3 +1,17 @@
+### 3.2.1
+<ul>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed possible issue with update validation at end of update
+						</li>
+					</ul>
+				</li>
+			</ul>
+
+
+
 ## 3.2
 <ul>
 				<li>
