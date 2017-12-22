@@ -1,3 +1,39 @@
+## 3.3
+<ul>
+				<li>
+					Features
+					<ul>
+						<li>
+							Added notification count for tabs
+						</li>
+						<li>
+							Added no logs to display message when filtered / or no logs are visible
+						</li>
+						<li>
+							Added on hover to tabs to show last line
+						</li>
+						<li>
+							Added clear all button for notifications
+						</li>
+						<li>
+							Added new ocean theme!
+						</li>
+						<li>
+							View some files from Log-Hog (dev tools)
+						</li>
+					</ul>
+				</li>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Cleaned up / grouped settings.
+						</li>
+					</ul>
+				</li>
+			</ul>
+
+
 ### 3.2.1
 <ul>
 				<li>
