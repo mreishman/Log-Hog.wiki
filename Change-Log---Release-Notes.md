@@ -65,6 +65,9 @@
 						<li>
 							Config restore options
 						</li>
+<li>
+							Filter logs by title
+						</li>
 					</ul>
 				</li>
 				<li>
