@@ -1,3 +1,29 @@
+### Scroll on load for first log, fixed in 3.5
+
+patch if not on that (in the afterPollFunctionComplete at the end of the if(firstLoad)  
+
+
+
+			var windows = Object.keys(logDisplayArray);
+			var lengthOfWindows = windows.length;
+			for(var i = 0; i < lengthOfWindows; i++)
+			{
+				if(logDisplayArray[i] !== null)
+				{
+					var logsCheck = Object.keys(logs);
+					var lengthOfLogsCheck = logsCheck.length;
+					for(var j = 0; j < lengthOfLogsCheck; j++)
+					{
+						if(logDisplayArray[i] === logsCheck[j])
+						{
+							document.getElementById("log"+i+"Td").scrollTop = $("#log"+i).outerHeight();
+						}
+					}
+				}
+			}
+
+
+
 ### Possible setup error in 3.0 / 3.1 Beta 4 / 3.2 Alpha 4 (Fixed in 3.1 Beta 5 / 3.2 Beta)
 
 > Javascript errors when adding / removing lines in watchlist
