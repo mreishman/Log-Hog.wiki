@@ -1,7 +1,6 @@
 ## 3.5
 
-3.5
-			<ul>
+<ul>
 				<li>
 					Features
 					<ul>
