@@ -1,3 +1,9 @@
+### 4.1 Betas
+
+Update issue for betas 4.1, run `installUpdates('');` after a check for udpate to trigger update (or refresh page) (4.1.1 beta version is re-download of 4.1 with fix, 4.1.2 beta version is same as 4.1.1 regular)
+
+
+
 ### Scroll on load for first log, fixed in 3.5
 
 patch if not on that (in the afterPollFunctionComplete at the end of the if(firstLoad)  
