@@ -1,3 +1,71 @@
+
+### 4.1.1
+
+<ul>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed some update issues with new updater
+						</li>
+					</ul>
+				</li>
+			</ul>
+
+
+## 4.1
+
+<ul>
+				<li>
+					Features
+					<ul>
+						<li>
+							New folder popup interface! (shows dir tree)
+						</li>
+						<li>
+							Changed patern to dropdown select (for easier filtering of folders)
+						</li>
+						<li>
+							Update page now included in main menu (no page navigation needed)
+						</li>
+						<li>
+							Added right click to tmp enable/disable alerts for specific logs
+						</li>
+					</ul>
+				</li>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed issues with split files button showing up on folders with no files
+						</li>
+						<li>
+							Subfiles for folders now show up when adding new files (without needing a reload of the page)
+						</li>
+						<li>
+							Fixed issue with menu settings not having reset button
+						</li>
+						<li>
+							Fixed bug with default watchlist pattern not showing up in settings
+						</li>
+						<li>
+							Fixed issue with when switching groups not hiding currently selected if not in group when switching
+						</li>
+						<li>
+							Fixed issue with current window class being replaced each poll request
+						</li>
+						<li>
+							Optimized images for web (lower file sizes)
+						</li>
+						<li>
+							Added some missing images for themes)
+						</li>
+					</ul>
+				</li>
+			</ul>
+
+
+
 # 4.0
 
 <ul>
