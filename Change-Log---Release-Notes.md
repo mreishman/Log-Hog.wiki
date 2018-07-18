@@ -766,6 +766,24 @@
 				</li>
 			</ul>
 
+### 2.3.6
+
+
+<ul>		
+				<li>		
+					Added option to switch to beta branch, to get features earlier! (and help with finding bugs)		
+				</li>		
+			</ul>
+
+
+### 2.3.5.1
+
+<ul>
+				<li>
+					Bug fixes for updater
+				</li>
+			</ul>
+
 
 ### 2.3.5
 
