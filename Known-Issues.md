@@ -1,3 +1,49 @@
+### 4.0 - 4.2.2 Firefox
+
+To fix style display issue in firefox for the main menu, copy the following code into base.css (Fixed in 5.0+)
+
+```
+
+.settingsUlFS 
+{
+  width: 200px;
+  position: absolute;
+  bottom: 0;
+  top: 46px;
+  left: 0;
+  -webkit-padding-start: 0;
+  -webkit-margin-before: 0;
+  -webkit-margin-after: 0;
+  -moz-padding-start: 0;
+  -moz-margin-before: 0;
+  -moz-margin-after: 0;
+  overflow: auto;
+  margin: 0;
+}
+
+.settingsUlSub
+{
+  width: 200px;
+  position: absolute;
+  bottom: 0;
+  top: 46px;
+  left: 201;
+  -webkit-padding-start: 0;
+  -webkit-margin-before: 0;
+  -webkit-margin-after: 0;
+  -moz-padding-start: 0;
+  -moz-margin-before: 0;
+  -moz-margin-after: 0;
+  overflow: auto;
+  margin: 0;
+}
+
+
+
+```
+
+
+
 ### 4.1 Betas
 
 Update issue for betas 4.1, run `installUpdates('');` after a check for udpate to trigger update (or refresh page) (4.1.1 beta version is re-download of 4.1 with fix, 4.1.2 beta version is same as 4.1.1 regular)
