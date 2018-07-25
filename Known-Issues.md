@@ -1,6 +1,15 @@
+### -- 4.1.1  Error in setup, fixed in master & 4.2.4
+
+Change line to 
+
+`var popupSettingsArray = JSON.parse(<?php echo json_encode($popupSettingsArray) ?>);`
+
+in steps 1-3
+
+
 ### 4.0 - 4.2.2 Firefox
 
-To fix style display issue in firefox for the main menu, copy the following code into base.css (Fixed in 5.0+)
+To fix style display issue in firefox for the main menu, copy the following code into base.css (Fixed in 4.2.3+)
 
 ```
 
