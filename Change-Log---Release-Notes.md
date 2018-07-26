@@ -70,9 +70,6 @@
 						<li>
 							Fixed bug with counter if line count changed for log before refresh (sorta)
 						</li>
-						<li>
-							Fixed issue with some selectors in settings not showing sub content correctly on toggle
-						</li>
 					</ul>
 				</li>
 			</ul>
@@ -87,6 +84,9 @@
 					<ul>
 						<li>
 							Fixed bug in setup (also in 4.1.1.1)
+						</li>
+						<li>
+							Fixed issue with some selectors in settings not showing sub content correctly on toggle
 						</li>
 					</ul>
 				</li>
