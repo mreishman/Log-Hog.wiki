@@ -1,4 +1,4 @@
-### -- 4.1.1  Error in setup, fixed in master & 4.2.4
+### -- 4.1.1  Error in setup, fixed in 4.1.1.1 (Non auto update) & 4.2.4 (Auto update)
 
 Change line to 
 
