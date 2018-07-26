@@ -73,7 +73,6 @@
 						<li>
 							Fixed issue with some selectors in settings not showing sub content correctly on toggle
 						</li>
-
 					</ul>
 				</li>
 			</ul>
