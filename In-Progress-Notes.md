@@ -2,7 +2,10 @@
 
 <ul>
 <li>
-Fixed bug with font color for logs not being applied correctly
+Fixed bug with main font color for logs not being applied correctly
+</li>
+<li>
+Fixed bug with highlight font color for logs not being applied correctly
 </li>
 </ul>
 
@@ -23,6 +26,9 @@ Added option to slow down the poll rate or pause the poll on index when viewing 
 </li>
 <li>
 Added style option for log side bar display
+</li>
+<li>
+Moved addons page to full screen menu
 </li>
 </ul>
 </li>
