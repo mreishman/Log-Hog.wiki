@@ -33,6 +33,12 @@ Added style option for log side bar display
 <li>
 Moved addons page to full screen menu
 </li>
+<li>
+Added more noticeable notification for off screen logs
+</li>
+<li>
+Added option to change max height of log tabs area on index
+</li>
 </ul>
 </li>
 </ul>
