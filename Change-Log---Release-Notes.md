@@ -74,6 +74,20 @@
 				</li>
 			</ul>
 
+### 4.2.5
+
+<ul>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed issue with clear log not hiding after clear
+						</li>
+					</ul>
+				</li>
+			</ul>
+
+
 
 
 ### 4.2.4
