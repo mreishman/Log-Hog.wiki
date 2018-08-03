@@ -39,6 +39,9 @@ Added more noticeable notification for off screen logs
 <li>
 Added option to change max height of log tabs area on index
 </li>
+<li>
+Added option in watchlist to add new file or folder from a previous file or folder base folder
+</li>
 </ul>
 </li>
 </ul>
