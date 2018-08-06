@@ -26,6 +26,9 @@ Added option to change max height of log tabs area on index
 <li>
 Added option in watchlist to add new file or folder from a previous file or folder base folder
 </li>
+<li>
+Added link to themes in full screen menu
+</li>
 </ul>
 </li>
 </ul>
