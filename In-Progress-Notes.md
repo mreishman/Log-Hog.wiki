@@ -29,6 +29,9 @@ Added option in watchlist to add new file or folder from a previous file or fold
 <li>
 Added link to themes in full screen menu
 </li>
+<li>
+Added right click clear all notifications on notification button
+</li>
 </ul>
 </li>
 <li>
