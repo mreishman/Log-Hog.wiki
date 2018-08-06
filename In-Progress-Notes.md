@@ -31,4 +31,12 @@ Added link to themes in full screen menu
 </li>
 </ul>
 </li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with right click on log in menu not respecting right click menu enabled option
+</li>
+</ul>
+</li>
 </ul>
