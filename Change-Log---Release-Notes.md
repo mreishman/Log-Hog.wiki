@@ -1,8 +1,8 @@
 ### 5.0.1
 
 <ul>
-Bug Fixes
 <li>
+Bug Fixes
 <ul>
 <li>
 Fixed bug with main font color for logs not being applied correctly
