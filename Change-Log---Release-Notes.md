@@ -1,6 +1,9 @@
 ### 5.0.1
 
 <ul>
+Bug Fixes
+<li>
+<ul>
 <li>
 Fixed bug with main font color for logs not being applied correctly
 </li>
@@ -11,7 +14,8 @@ Fixed bug with highlight font color for logs not being applied correctly
 Fixed bug with multi log settings still showing up if disabled
 </li>
 </ul>
-
+</li>
+</ul>
 
 
 # 5.0
