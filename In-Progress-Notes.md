@@ -1,3 +1,8 @@
+# Below are notes for the current versions of Log-Hog that are in progress. 
+
+
+
+
 ### 5.0.2
 
 <ul>
