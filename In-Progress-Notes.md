@@ -10,6 +10,9 @@ Fixed bug with poll not working correctly if no logs on initial load.
 <li>
 Fixed bug with php file trim breaking poll logic by throwing errors on files that are too big to open.
 </li>
+<li>
+Fixed bug with right click on log in menu not respecting right click menu enabled option
+</li>
 </ul>
 </li>
 </ul>
@@ -58,7 +61,7 @@ Added right click clear all notifications on notification button
 Bug Fixes
 <ul>
 <li>
-Fixed bug with right click on log in menu not respecting right click menu enabled option
+...
 </li>
 </ul>
 </li>
