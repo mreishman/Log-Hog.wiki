@@ -1,3 +1,23 @@
+### 5.0.2
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with poll not working correctly if no logs on initial load.
+</li>
+<li>
+Fixed bug with php file trim breaking poll logic by throwing errors on files that are too big to open.
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
 ## 5.1
 
 
