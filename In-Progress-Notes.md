@@ -60,6 +60,9 @@ Added link to themes in full screen menu
 <li>
 Added right click clear all notifications on notification button
 </li>
+<li>
+When clearing or deleting logs, a temporary version is saved (of the last n lines) in a log-hog folder. These are view-able from the history icon.
+</li>
 </ul>
 </li>
 <li>
