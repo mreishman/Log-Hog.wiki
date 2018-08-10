@@ -18,6 +18,9 @@ Fixed bug with php file trim breaking poll logic by throwing errors on files tha
 <li>
 Fixed bug with right click on log in menu not respecting right click menu enabled option
 </li>
+<li>
+Fixed bug with setup stuff
+</li>
 </ul>
 </li>
 </ul>
