@@ -3,31 +3,6 @@ Below are notes for the current versions of Log-Hog that are in progress.
 
 
 
-### 5.0.2
-
-<ul>
-<li>
-Bug Fixes
-<ul>
-<li>
-Fixed bug with poll not working correctly if no logs on initial load.
-</li>
-<li>
-Fixed bug with php file trim breaking poll logic by throwing errors on files that are too big to open.
-</li>
-<li>
-Fixed bug with right click on log in menu not respecting right click menu enabled option
-</li>
-<li>
-Fixed bug with setup stuff
-</li>
-</ul>
-</li>
-</ul>
-
-
-
-
 
 ## 5.1
 
