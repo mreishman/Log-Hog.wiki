@@ -1,3 +1,29 @@
+### 5.0.2
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with poll not working correctly if no logs on initial load.
+</li>
+<li>
+Fixed bug with php file trim breaking poll logic by throwing errors on files that are too big to open.
+</li>
+<li>
+Fixed bug with right click on log in menu not respecting right click menu enabled option
+</li>
+<li>
+Fixed bug with setup stuff
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
 ### 5.0.1
 
 <ul>
@@ -93,6 +119,22 @@ Fixed bug with multi log settings still showing up if disabled
 					</ul>
 				</li>
 			</ul>
+
+### 4.2.6
+
+<ul>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed issue with setup watchlist
+						</li>
+					</ul>
+				</li>
+			</ul>
+
+
+
 
 ### 4.2.5
 
