@@ -41,6 +41,28 @@ Added right click clear all notifications on notification button
 <li>
 When clearing or deleting logs, a temporary version is saved (of the last n lines) in a log-hog folder. These are view-able from the history icon.
 </li>
+<li>
+Added new space theme
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
+
+# Template 
+
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
 </ul>
 </li>
 <li>
