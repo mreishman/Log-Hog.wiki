@@ -44,6 +44,9 @@ When clearing or deleting logs, a temporary version is saved (of the last n line
 <li>
 Added new space theme
 </li>
+<li>
+Add more than one group to a file, just add spaces!
+</li>
 </ul>
 </li>
 </ul>
