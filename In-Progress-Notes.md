@@ -1,5 +1,18 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
+### 5.0.3
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with temporarily hiding logs showing up when toggling groups
+</li>
+</ul>
+</li>
+</ul>
+
 
 
 
