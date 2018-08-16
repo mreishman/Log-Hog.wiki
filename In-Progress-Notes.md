@@ -9,6 +9,9 @@ Bug Fixes
 <li>
 Fixed bug with temporarily hiding logs showing up when toggling groups
 </li>
+<li>
+Fixed possible bug with restore CSS not being versioned
+</li>
 </ul>
 </li>
 </ul>
