@@ -12,6 +12,18 @@ Fixed bug with temporarily hiding logs showing up when toggling groups
 <li>
 Fixed possible bug with restore CSS not being versioned
 </li>
+<li>
+Fixed bug with groups not updating correctly when changing groups in watchlist (without reload)
+</li>
+<li>
+Fixed bug with log names that include groups not updating correctly (without reload)
+</li>
+<li>
+Fixed bug with group selector not updating correctly when removing logs (without reload)
+</li>
+<li>
+Fixed bug with group selector not updating correctly temporary hiding logs
+</li>
 </ul>
 </li>
 </ul>
