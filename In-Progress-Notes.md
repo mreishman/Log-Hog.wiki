@@ -24,6 +24,9 @@ Fixed bug with group selector not updating correctly when removing logs (without
 <li>
 Fixed bug with group selector not updating correctly temporary hiding logs
 </li>
+<li>
+Fixed font style issue with some themes and error / no log messages
+</li>
 </ul>
 </li>
 </ul>
