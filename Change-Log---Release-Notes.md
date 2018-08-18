@@ -1,3 +1,36 @@
+
+### 5.0.3
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with temporarily hiding logs showing up when toggling groups
+</li>
+<li>
+Fixed possible bug with restore CSS not being versioned
+</li>
+<li>
+Fixed bug with groups not updating correctly when changing groups in watchlist (without reload)
+</li>
+<li>
+Fixed bug with log names that include groups not updating correctly (without reload)
+</li>
+<li>
+Fixed bug with group selector not updating correctly when removing logs (without reload)
+</li>
+<li>
+Fixed bug with group selector not updating correctly temporary hiding logs
+</li>
+<li>
+Fixed font style issue with some themes and error / no log messages
+</li>
+</ul>
+</li>
+</ul>
+
+
 ### 5.0.2
 
 <ul>
