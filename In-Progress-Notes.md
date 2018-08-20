@@ -10,6 +10,9 @@ Bug Fixes
 <li>
 Fixed flickering of reset button on scroll in settings pages
 </li>
+<li>
+Changed load of watchlist buttons until after load
+</li>
 </ul>
 </li>
 </ul>
