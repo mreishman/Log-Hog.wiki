@@ -1,5 +1,21 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
+### 5.0.4
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed flickering of reset button on scroll in settings pages
+</li>
+</ul>
+</li>
+</ul>
+
+
+
 
 
 ## 5.1
