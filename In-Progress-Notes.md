@@ -13,6 +13,9 @@ Fixed flickering of reset button on scroll in settings pages
 <li>
 Changed load of watchlist buttons until after load
 </li>
+<li>
+Fixed bug with watchlist reset and adding after reset
+</li>
 </ul>
 </li>
 </ul>
