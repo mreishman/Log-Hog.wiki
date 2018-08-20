@@ -16,6 +16,9 @@ Changed load of watchlist buttons until after load
 <li>
 Fixed bug with watchlist reset and adding after reset
 </li>
+<li>
+Fixed small style bug on theme page
+</li>
 </ul>
 </li>
 </ul>
