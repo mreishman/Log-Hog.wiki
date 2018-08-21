@@ -19,6 +19,9 @@ Fixed bug with watchlist reset and adding after reset
 <li>
 Fixed small style bug on theme page
 </li>
+<li>
+Fixed styling bug with upgrade config and upgrade layout pages
+</li>
 </ul>
 </li>
 </ul>
