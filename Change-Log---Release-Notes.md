@@ -158,7 +158,7 @@ Fixed bug with multi log settings still showing up if disabled
 ### 4.2.7
 
 
-			<ul>
+<ul>
 				<li>
 					Bug Fixes
 					<ul>
