@@ -153,6 +153,25 @@ Fixed bug with multi log settings still showing up if disabled
 				</li>
 			</ul>
 
+
+
+### 4.2.7
+
+
+			<ul>
+				<li>
+					Bug Fixes
+					<ul>
+						<li>
+							Fixed bugs with file verification in clear log and delete log functions
+						</li>
+						<li>
+							Fixed bug with clear all logs not working correctly
+						</li>
+					</ul>
+				</li>
+			</ul>
+
 ### 4.2.6
 
 <ul>
