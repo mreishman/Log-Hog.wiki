@@ -28,6 +28,9 @@ Shows popup message if an error occurs when trying to clear a log or delete a lo
 <li>
 Fixed display bug with notification count icon with poll notice banner
 </li>
+<li>
+Fixed bug with ajax request and closing file list popup too quickly
+</li>
 </ul>
 </li>
 </ul>
