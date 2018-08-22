@@ -25,6 +25,9 @@ Fixed styling bug with upgrade config and upgrade layout pages
 <li>
 Shows popup message if an error occurs when trying to clear a log or delete a log
 </li>
+<li>
+Fixed display bug with notification count icon with poll notice banner
+</li>
 </ul>
 </li>
 </ul>
