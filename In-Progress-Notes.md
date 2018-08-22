@@ -90,14 +90,6 @@ Add more than one group to a folder in watchlist, just add spaces!
 </li>
 </ul>
 </li>
-<li>
-Bug Fixes
-<ul>
-<li>
-Archive button for logs doesn't require refresh to work properly
-</li>
-</ul>
-</li>
 </ul>
 
 
