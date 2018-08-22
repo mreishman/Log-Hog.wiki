@@ -34,6 +34,9 @@ Fixed bug with ajax request and closing file list popup too quickly
 <li>
 Fixed bug with ajax request and update sub files display of folder
 </li>
+<li>
+Fixed bug with reset watchlist and default display of expanded / condensed
+</li>
 </ul>
 </li>
 </ul>
