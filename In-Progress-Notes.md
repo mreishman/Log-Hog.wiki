@@ -31,6 +31,9 @@ Fixed display bug with notification count icon with poll notice banner
 <li>
 Fixed bug with ajax request and closing file list popup too quickly
 </li>
+<li>
+Fixed bug with ajax request and update sub files display of folder
+</li>
 </ul>
 </li>
 </ul>
