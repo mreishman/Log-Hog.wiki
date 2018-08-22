@@ -95,7 +95,26 @@ Add more than one group to a folder in watchlist, just add spaces!
 </li>
 </ul>
 
+## 5.2
 
+<ul>
+<li>
+Features
+<ul>
+<li>
+Cleaned up look of top bar by merging group settings and filter settings together
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
 
 
 
