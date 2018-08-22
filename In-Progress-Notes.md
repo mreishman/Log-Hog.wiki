@@ -37,6 +37,9 @@ Fixed bug with ajax request and update sub files display of folder
 <li>
 Fixed bug with reset watchlist and default display of expanded / condensed
 </li>
+<li>
+Fixed bug with archive / delete log not reflecting until refresh of page
+</li>
 </ul>
 </li>
 </ul>
