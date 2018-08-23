@@ -1,5 +1,20 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
+### 5.0.6
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Bug fix with poll logic and content filter
+</li>
+</ul>
+</li>
+</ul>
+
+
+
 
 ## 5.1
 
