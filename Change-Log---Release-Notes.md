@@ -1,3 +1,20 @@
+### 5.0.5
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with poll update broken in 5.0.4 update
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
 ### 5.0.4
 
 
