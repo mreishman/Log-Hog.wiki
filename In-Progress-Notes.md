@@ -15,6 +15,9 @@ Possibly decreased save times by reducing the number of failed save checks
 <li>
 Bugfix for check for update with addons
 </li>
+<li>
+fixed bug with update versions where version is greater than 10
+</li>
 </ul>
 </li>
 </ul>
