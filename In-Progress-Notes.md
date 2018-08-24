@@ -18,6 +18,9 @@ Bugfix for check for update with addons
 <li>
 Fixed bug with update versions where version is greater than 10
 </li>
+<li>
+Style fix for sub files in folders on watchlist
+</li>
 </ul>
 </li>
 </ul>
