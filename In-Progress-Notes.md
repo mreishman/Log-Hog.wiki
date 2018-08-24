@@ -12,6 +12,9 @@ Bug fix with poll logic and content filter
 <li>
 Possibly decreased save times by reducing the number of failed save checks
 </li>
+<li>
+Bugfix for check for update with addons
+</li>
 </ul>
 </li>
 </ul>
