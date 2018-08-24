@@ -10,7 +10,7 @@ Bug Fixes
 Bug fix with poll logic and content filter
 </li>
 <li>
-Possibly decreased save times by reducing the number of failed save checks (only will see improvement if there was a delay in save checks before)
+Possibly decreased save times by reducing the number of failed save checks
 </li>
 </ul>
 </li>
