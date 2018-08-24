@@ -21,6 +21,9 @@ Fixed bug with update versions where version is greater than 10
 <li>
 Style fix for sub files in folders on watchlist
 </li>
+<li>
+Fixed bug with possible redirect loop on upgrade theme
+</li>
 </ul>
 </li>
 </ul>
