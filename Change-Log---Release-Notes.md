@@ -1,3 +1,37 @@
+
+### 5.0.6
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Bug fix with poll logic and content filter
+</li>
+<li>
+Possibly decreased save times by reducing the number of failed save checks
+</li>
+<li>
+Bugfix for check for update with addons
+</li>
+<li>
+Fixed bug with update versions where version is greater than 10
+</li>
+<li>
+Style fix for sub files in folders on watchlist
+</li>
+<li>
+Fixed bug with possible redirect loop on upgrade theme
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
+
 ### 5.0.5
 
 <ul>
