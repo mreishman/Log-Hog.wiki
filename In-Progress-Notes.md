@@ -19,6 +19,9 @@ Bug Fixes
 <li>
 Merged update / update notice icons together for somewhat cleaner look
 </li>
+<li>
+Better support for smaller resolution screens in full screen menu
+</li>
 </ul>
 </li>
 </ul>
