@@ -17,7 +17,7 @@ Cleaned up look of top bar by merging group settings and filter settings togethe
 Bug Fixes
 <ul>
 <li>
-...
+Merged update / update notice icons together for somewhat cleaner look
 </li>
 </ul>
 </li>
