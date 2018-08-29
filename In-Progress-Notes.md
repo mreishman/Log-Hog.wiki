@@ -18,6 +18,9 @@ Fixed bug with clicking off of watchlist before load ends
 <li>
 Fixed bug with not checking for save before toggle menu
 </li>
+<li>
+Fixed restore downloading wrong branch
+</li>
 </ul>
 </li>
 </ul>
