@@ -1,5 +1,22 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
+### 5.0.7
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed styling issue on logs with spacing
+</li>
+<li>
+Fixed bug with restore popup
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 
 ## 5.2
