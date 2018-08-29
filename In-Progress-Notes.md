@@ -12,6 +12,12 @@ Fixed styling issue on logs with spacing
 <li>
 Fixed bug with restore popup
 </li>
+<li>
+Fixed bug with clicking off of watchlist before load ends
+</li>
+<li>
+Fixed bug with not checking for save before toggle menu
+</li>
 </ul>
 </li>
 </ul>
