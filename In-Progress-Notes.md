@@ -21,6 +21,12 @@ Fixed bug with not checking for save before toggle menu
 <li>
 Fixed restore downloading wrong branch
 </li>
+<li>
+Fixed style issue with watchlist dropdown
+</li>
+<li>
+Fixed bug with not being able to select file type selector in watchlist dropdown
+</li>
 </ul>
 </li>
 </ul>
