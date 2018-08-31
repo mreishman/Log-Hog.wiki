@@ -27,6 +27,9 @@ Fixed style issue with watchlist dropdown
 <li>
 Fixed bug with not being able to select file type selector in watchlist dropdown
 </li>
+<li>
+Fixed bug with sub file lists causing errors when recursive is enabled
+</li>
 </ul>
 </li>
 </ul>
