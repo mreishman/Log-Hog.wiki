@@ -46,6 +46,41 @@ Add more than one group to a folder in watchlist, just add spaces!
 </ul>
 
 
+### 5.0.7
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed styling issue on logs with spacing
+</li>
+<li>
+Fixed bug with restore popup
+</li>
+<li>
+Fixed bug with clicking off of watchlist before load ends
+</li>
+<li>
+Fixed bug with not checking for save before toggle menu
+</li>
+<li>
+Fixed restore downloading wrong branch
+</li>
+<li>
+Fixed style issue with watchlist dropdown
+</li>
+<li>
+Fixed bug with not being able to select file type selector in watchlist dropdown
+</li>
+<li>
+Fixed bug with sub file lists causing errors when recursive is enabled
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 ### 5.0.6
 
