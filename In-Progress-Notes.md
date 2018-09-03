@@ -1,6 +1,21 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
 
+### 5.0.8 
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed issue with redirect on theme upgrade not copying over image / css
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 ## 5.2
 
