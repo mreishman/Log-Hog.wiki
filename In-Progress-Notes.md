@@ -11,6 +11,9 @@ Bug Fixes
 <li>
 Fixed issue with redirect on theme upgrade not copying over image / css
 </li>
+<li>
+Fixed issue with update error with long timeouts for verify unzip file
+</li>
 </ul>
 </li>
 </ul>
