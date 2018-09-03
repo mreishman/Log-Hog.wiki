@@ -1,3 +1,17 @@
+5.0.6? / 5.0 beta 1/2? (Fixed in 5.0.8 & 5.1 beta 3)
+
+Update error could not verify action was executed
+
+Change updater.php 
+
+```
+else if(action == 'unzipUpdateAndReturnArray')
+{
+	unzipBranch();
+}
+```
+
+
 ### -- 4.1.1  Error in setup, fixed in 4.1.1.1 (Non auto update) & 4.2.4 (Auto update)
 
 Change line to 
