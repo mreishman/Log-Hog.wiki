@@ -35,6 +35,9 @@ Features
 <li>
 Cleaned up look of top bar by merging group settings and filter settings together
 </li>
+<li>
+Moved themes page to main menu
+</li>
 </ul>
 </li>
 <li>
