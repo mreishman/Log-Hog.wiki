@@ -17,6 +17,9 @@ Fixed issue with update error with long timeouts for verify unzip file
 <li>
 Fixed issue with favicon on index page
 </li>
+<li>
+Fixed issue on update in progress page not redirecting correctly (also added option to manually redirect to updater)
+</li>
 </ul>
 </li>
 </ul>
