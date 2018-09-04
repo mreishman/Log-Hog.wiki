@@ -49,6 +49,9 @@ Merged update / update notice icons together for somewhat cleaner look
 <li>
 Better support for smaller resolution screens in full screen menu
 </li>
+<li>
+Changed loading method for javascript, adding in better error detection
+</li>
 </ul>
 </li>
 </ul>
