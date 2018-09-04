@@ -14,6 +14,9 @@ Fixed issue with redirect on theme upgrade not copying over image / css
 <li>
 Fixed issue with update error with long timeouts for verify unzip file
 </li>
+<li>
+Fixed issue with favicon on index page
+</li>
 </ul>
 </li>
 </ul>
