@@ -20,6 +20,12 @@ Fixed issue with favicon on index page
 <li>
 Fixed issue on update in progress page not redirecting correctly (also added option to manually redirect to updater)
 </li>
+<li>
+Updated some error messages on upgrade config, upgrade theme and download functions
+</li>
+<li>
+An error in the main updater will not clear log before showing error message
+</li>
 </ul>
 </li>
 </ul>
