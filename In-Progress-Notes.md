@@ -1,5 +1,26 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
+### 5.0.9
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed possible update check errors 
+</li>
+<li>
+Added popup for if update check is already in progress when trying to check for update (in same window)
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
 
 
 ## 5.2
