@@ -16,6 +16,9 @@ Added popup for if update check is already in progress when trying to check for 
 <li>
 bugfix for possible never ending poll request for verify update check
 </li>
+<li>
+bugfix for possible never ending poll request for verify pre-install version change check
+</li>
 </ul>
 </li>
 </ul>
