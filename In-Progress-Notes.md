@@ -22,6 +22,9 @@ bugfix for possible never ending poll request for verify pre-install version cha
 <li>
 bugfix for possible issue on selecting text on logs
 </li>
+<li>
+bugfix for incorrect title being set on window re-focus (if poll background pause is disabled, and flash title is enabled)
+</li>
 </ul>
 </li>
 </ul>
