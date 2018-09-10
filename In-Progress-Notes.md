@@ -13,6 +13,9 @@ Fixed possible update check errors
 <li>
 Added popup for if update check is already in progress when trying to check for update (in same window)
 </li>
+<li>
+bugfix for possible never ending poll request for verify update check
+</li>
 </ul>
 </li>
 </ul>
