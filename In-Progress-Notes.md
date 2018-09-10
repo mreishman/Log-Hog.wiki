@@ -55,6 +55,9 @@ Better support for smaller resolution screens in full screen menu
 <li>
 Changed loading method for javascript, adding in better error detection
 </li>
+<li>
+More images now loaded on-demand (less images in initial load, of which some are not needed - determined by settings)
+</li>
 </ul>
 </li>
 </ul>
