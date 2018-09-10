@@ -19,6 +19,9 @@ bugfix for possible never ending poll request for verify update check
 <li>
 bugfix for possible never ending poll request for verify pre-install version change check
 </li>
+<li>
+bugfix for possible issue on selecting text on logs
+</li>
 </ul>
 </li>
 </ul>
