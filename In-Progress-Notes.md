@@ -20,6 +20,9 @@ bugfix for possible never ending poll request for verify update check
 bugfix for possible never ending poll request for verify pre-install version change check
 </li>
 <li>
+Added check for file size verification on download
+</li>
+<li>
 bugfix for possible issue on selecting text on logs
 </li>
 <li>
