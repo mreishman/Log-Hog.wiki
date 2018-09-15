@@ -47,6 +47,42 @@ Add more than one group to a folder in watchlist, just add spaces!
 
 
 
+
+### 5.0.9
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed possible update check errors 
+</li>
+<li>
+Added popup for if update check is already in progress when trying to check for update (in same window)
+</li>
+<li>
+bugfix for possible never ending poll request for verify update check
+</li>
+<li>
+bugfix for possible never ending poll request for verify pre-install version change check
+</li>
+<li>
+Added check for file size verification on download
+</li>
+<li>
+bugfix for possible issue on selecting text on logs
+</li>
+<li>
+bugfix for incorrect title being set on window re-focus (if poll background pause is disabled, and flash title is enabled)
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
 ### 5.0.8 
 
 
