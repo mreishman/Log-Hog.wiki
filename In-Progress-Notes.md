@@ -20,7 +20,7 @@ Cleaned up look of top bar by merging group settings and filter settings togethe
 Moved themes page to main menu
 </li>
 <li>
-Customize folder color schemes by adding your own! 
+Customize folder color schemes, add and edit new color schemes for files and folders 
 </li>
 <li>
 Save current layout as on load layout from index page
