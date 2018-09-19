@@ -19,6 +19,12 @@ Cleaned up look of top bar by merging group settings and filter settings togethe
 <li>
 Moved themes page to main menu
 </li>
+<li>
+Customize folder color schemes by adding your own! 
+</li>
+<li>
+Save current layout as on load layout from index page
+</li>
 </ul>
 </li>
 <li>
