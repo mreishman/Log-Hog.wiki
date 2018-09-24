@@ -21,6 +21,9 @@ Added clear selection from log layout for individual files
 <li>
 Fixed bug after initial save where it would only show no log selected message before initial save
 </li>
+<li>
+Fixed bug with double border height on index page for menu
+</li>
 </ul>
 </li>
 </ul>
