@@ -36,6 +36,9 @@ Fixed issue with sidebar background colors not extending
 <li>
 Fixed issues with spacing on log rows in chrome
 </li>
+<li>
+Fixed bug with scroll of sidebar for logs for small screens (height)
+</li>
 </ul>
 </li>
 </ul>
