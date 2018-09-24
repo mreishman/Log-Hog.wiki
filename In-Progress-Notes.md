@@ -1,7 +1,29 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
 
+### 5.1.2
 
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Added clear selection from log layout for individual files
+</li>
+<li>
+Fixed bug after initial save where it would only show no log selected message before initial save
+</li>
+</ul>
+</li>
+</ul>
 
 
 
