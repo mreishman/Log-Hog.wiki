@@ -27,6 +27,9 @@ Fixed bug with double border height on index page for menu
 <li>
 Added out of counter for upgrade scripts in updater
 </li>
+<li>
+Changed minimum save verification number to 1 (previously was 0, but code will always make 1 check)
+</li>
 </ul>
 </li>
 </ul>
