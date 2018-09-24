@@ -24,6 +24,9 @@ Fixed bug after initial save where it would only show no log selected message be
 <li>
 Fixed bug with double border height on index page for menu
 </li>
+<li>
+Added out of counter for upgrade scripts in updater
+</li>
 </ul>
 </li>
 </ul>
