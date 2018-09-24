@@ -30,6 +30,12 @@ Added out of counter for upgrade scripts in updater
 <li>
 Changed minimum save verification number to 1 (previously was 0, but code will always make 1 check)
 </li>
+<li>
+Fixed issue with sidebar background colors not extending
+</li>
+<li>
+Fixed issues with spacing on log rows in chrome
+</li>
 </ul>
 </li>
 </ul>
