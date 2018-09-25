@@ -39,6 +39,9 @@ Fixed issues with spacing on log rows in chrome
 <li>
 Fixed bug with scroll of sidebar for logs for small screens (height)
 </li>
+<li>
+Added option on error page to reset update progress files back to default
+</li>
 </ul>
 </li>
 </ul>
