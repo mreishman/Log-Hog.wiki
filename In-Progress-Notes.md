@@ -34,6 +34,9 @@ Fixed bug with scroll of sidebar for logs for small screens (height)
 <li>
 Added option on error page to reset update progress files back to default
 </li>
+<li>
+For some early update failures (Download, extract), Log-Hog will automatically try to revert changes made in the update process
+</li>
 </ul>
 </li>
 </ul>
