@@ -37,6 +37,9 @@ Added option on error page to reset update progress files back to default
 <li>
 For some early update failures (Download, extract), Log-Hog will automatically try to revert changes made in the update process
 </li>
+<li>
+Updated loading message for files that are not readable and return file size of NaN
+</li>
 </ul>
 </li>
 </ul>
