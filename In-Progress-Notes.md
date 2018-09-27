@@ -83,6 +83,9 @@ Changed loading method for javascript, adding in better error detection
 <li>
 More images now loaded on-demand (less images in initial load, of which some were not needed - determined by custom settings)
 </li>
+<li>
+Small style changes to updater
+</li>
 </ul>
 </li>
 </ul>
