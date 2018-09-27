@@ -40,6 +40,9 @@ For some early update failures (Download, extract), Log-Hog will automatically t
 <li>
 Updated loading message for files that are not readable and return file size of NaN
 </li>
+<li>
+Bugfix for log menu if not in top mode
+</li>
 </ul>
 </li>
 </ul>
