@@ -26,6 +26,7 @@ core/php/pollCheck.php (for log trim)
 Updating either as git pull or within
 ```
 core/php/upgradeScripts/ (upgrade scripts for config files)
+core/php/settingsInstallUpdate/ (perform update actions)
 ```
 
 
