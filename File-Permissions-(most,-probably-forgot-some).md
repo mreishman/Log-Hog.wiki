@@ -4,6 +4,7 @@ Almost Always:
 ```
 core/php/settingsSaveAjax.php (Saving config file)
 local/default (Location of config file, and theme files)
+core/php/themeChangeLogic.php (upgrade theme files)
 ```
 
 Only for setup:
