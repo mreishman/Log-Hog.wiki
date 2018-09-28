@@ -46,6 +46,9 @@ Bugfix for log menu if not in top mode
 <li>
 Added unselect log to First Log select
 </li>
+<li>
+Fixed bug with conflicting pre selected logs in multilog and initial log select
+</li>
 </ul>
 </li>
 </ul>
