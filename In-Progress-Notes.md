@@ -43,6 +43,9 @@ Updated loading message for files that are not readable and return file size of 
 <li>
 Bugfix for log menu if not in top mode
 </li>
+<li>
+Added unselect log to First Log select
+</li>
 </ul>
 </li>
 </ul>
