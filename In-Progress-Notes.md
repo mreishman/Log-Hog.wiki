@@ -1,5 +1,18 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
+### 5.1.3
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with clear all action when popup is disabled
+</li>
+</ul>
+</li>
+</ul>
 
 
 
