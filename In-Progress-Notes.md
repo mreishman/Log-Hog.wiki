@@ -10,6 +10,9 @@ Bug Fixes
 <li>
 Fixed bug with clear all action when popup is disabled
 </li>
+<li>
+Clear all now properly (if enabled in settings) saves tmp versions of logs
+</li>
 </ul>
 </li>
 </ul>
