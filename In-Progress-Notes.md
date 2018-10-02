@@ -16,6 +16,9 @@ Clear all now properly (if enabled in settings) saves tmp versions of logs
 <li>
 Fixed bug when filtering logs where it would not auto select a new log if the preset log was hidden
 </li>
+<li>
+Fixed issues with highlight row spacing in firefox
+</li>
 </ul>
 </li>
 </ul>
