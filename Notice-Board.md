@@ -28,3 +28,15 @@ https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3517141
 Currently scheduled for beta release late Oct. / early Nov.
 
 Currently schedule for full release Nov. 26th.
+
+
+
+## 6.1
+![Progress](http://progressed.io/bar/0?title=planning)
+
+https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
+
+
+Currently scheduled for beta release late Nov. / early Dec.
+
+Currently schedule for full release Dec. 24th / 31st.
