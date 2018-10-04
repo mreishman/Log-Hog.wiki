@@ -41,6 +41,9 @@ More images now loaded on-demand (less images in initial load, of which some wer
 <li>
 Small style changes to updater
 </li>
+<li>
+Fixed bug with updater check, and checking for update when update check in progress
+</li>
 </ul>
 </li>
 </ul>
