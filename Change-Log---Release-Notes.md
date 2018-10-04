@@ -1,3 +1,29 @@
+### 5.1.3
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with clear all action when popup is disabled
+</li>
+<li>
+Clear all now properly (if enabled in settings) saves tmp versions of logs
+</li>
+<li>
+Fixed bug when filtering logs where it would not auto select a new log if the preset log was hidden
+</li>
+<li>
+Fixed issues with highlight row spacing in firefox
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
 ### 5.1.2
 
 <ul>
