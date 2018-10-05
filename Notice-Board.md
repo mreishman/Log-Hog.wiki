@@ -1,7 +1,9 @@
 Current Master: 5.1.3
 (current stable version)
+
 Current Freeze: 5.2
 (beta version, no new features being added, just bug fixes)
+
 Current Develop: 6.0
 (branch that is currently being worked on, new features / major changes)
 
