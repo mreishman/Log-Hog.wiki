@@ -19,6 +19,9 @@ Stable version of 5.2 is scheduled for release on Oct. 29th
 This is planned (if needed) for bug fixes for the 5.2 branch
 
 ## 6.0
+
+https://github.com/mreishman/Log-Hog/compare/5.2...mreishman:6.0
+
 ![Progress](http://progressed.io/bar/05?title=starting)
 
 Initial progress has started on the 6.0 branch
