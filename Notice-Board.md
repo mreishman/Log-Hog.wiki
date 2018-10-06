@@ -17,11 +17,13 @@ Current Develop: 6.0
 
 
 ## 5.2
-![Progress](http://progressed.io/bar/90?title=bugfixes)
+![Progress](http://progressed.io/bar/100?title=beta)
 
-Beta will be written over the weekend of Oct. 6th
+Beta written, needs testing before moving over to beta channel (5.1.9)
 
 Stable version of 5.2 is scheduled for release on Oct. 29th
+
+(Only changes to this branch will now be bug fixes specifically from 5.2)
 
 
 ## 5.2.1
@@ -42,11 +44,12 @@ https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3517141
 
 Currently scheduled for beta release late Oct. / early Nov.
 
-Currently schedule for full release Nov. 26th.
+Currently scheduled for full release Nov. 26th.
 
 
 
 ## 6.1
+
 ![Progress](http://progressed.io/bar/0?title=planning)
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
@@ -54,4 +57,4 @@ https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
 
 Currently scheduled for beta release late Nov. / early Dec.
 
-Currently schedule for full release Dec. 24th / 31st.
+Currently scheduled for full release Dec. 24th / 31st.
