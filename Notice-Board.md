@@ -21,6 +21,8 @@ Current Develop: 6.0
 
 Beta 1 Released
 
+Beta 2 scheduled for release on 15th or 22nd (https://github.com/mreishman/Log-Hog/compare/v5.1.9...5.2)
+
 Stable version of 5.2 is scheduled for release on Oct. 29th
 
 (Only changes to this branch will now be bug fixes specifically from 5.2)
