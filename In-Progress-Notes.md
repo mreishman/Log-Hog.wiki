@@ -50,6 +50,12 @@ Fixed bug that when clicking reset, the on change function stopped working
 <li>
 Fixed bug when saving popup settings
 </li>
+<li>
+Fixed bug with drop-down toggles not showing sometimes on first load (only for custom popup settings)
+</li>
+<li>
+Fixed bug with popup custom settings not showing up correctly if set
+</li>
 </ul>
 </li>
 </ul>
@@ -72,9 +78,6 @@ Bug Fixes
 <ul>
 <li>
 Fixed bug with drop-down toggles showing sub content incorrectly on a value of true when needing a value of custom
-</li>
-<li>
-Fixed bug with drop-down toggles not showing sometimes on first load (only for custom popup settings)
 </li>
 </ul>
 </li>
