@@ -71,6 +71,9 @@ Features
 <li>
 Initial loading looks better (added progress bar to file loading)
 </li>
+<li>
+More changes to experimental feature log formatting (For version 7.0)
+</li>
 </ul>
 </li>
 <li>
