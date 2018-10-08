@@ -44,6 +44,9 @@ Small style changes to updater
 <li>
 Fixed bug with updater check, and checking for update when update check in progress
 </li>
+<li>
+Fixed bug that when clicking reset, the on change function stopped working
+</li>
 </ul>
 </li>
 </ul>
