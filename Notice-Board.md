@@ -19,7 +19,7 @@ Current Develop: 6.0
 ## 5.2
 ![Progress](http://progressed.io/bar/100?title=beta)
 
-Beta written, needs testing before moving over to beta channel (5.1.9)
+Beta 1 Released
 
 Stable version of 5.2 is scheduled for release on Oct. 29th
 
