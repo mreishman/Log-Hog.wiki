@@ -53,6 +53,28 @@ Fixed bug that when clicking reset, the on change function stopped working
 
 
 
+# 6.0
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+Initial loading looks better (added progress bar to file loading)
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with drop-down toggles showing sub content incorrectly on a value of true when needing a value of custom
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 # Template 
 
