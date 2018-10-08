@@ -38,7 +38,7 @@ This is planned (if needed) for bug fixes for the 5.2 branch
 
 https://github.com/mreishman/Log-Hog/compare/5.2...mreishman:6.0
 
-![Progress](http://progressed.io/bar/23?title=starting)
+![Progress](http://progressed.io/bar/23?title=In_Progress)
 
 Initial progress has started on the 6.0 branch
 
