@@ -47,6 +47,9 @@ Fixed bug with updater check, and checking for update when update check in progr
 <li>
 Fixed bug that when clicking reset, the on change function stopped working
 </li>
+<li>
+Fixed bug when saving popup settings
+</li>
 </ul>
 </li>
 </ul>
