@@ -5,7 +5,10 @@ Current Freeze: 5.2
 (beta version, no new features being added, just bug fixes)
 
 Current Develop: 6.0
-(branch that is currently being worked on, new features / major changes)
+(branch that is currently being worked on anything with milestone 6.0 tag)
+
+Current Planning: 6.1
+Accepting new feature requests to milestone 6.1 tag
 
 
 
