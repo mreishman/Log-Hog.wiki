@@ -74,6 +74,9 @@ Initial loading looks better (added progress bar to file loading)
 <li>
 More changes to experimental feature log formatting (For version 7.0)
 </li>
+<li>
+Moved multi-log quick settings to sidebar (along with new one log toggle). Changed icon to more generic icon
+</li>
 </ul>
 </li>
 <li>
