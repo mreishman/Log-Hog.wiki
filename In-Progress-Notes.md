@@ -82,6 +82,9 @@ Bug Fixes
 <li>
 Fixed bug with drop-down toggles showing sub content incorrectly on a value of true when needing a value of custom
 </li>
+<li>
+Better versioning for js and css (not same, so versioning js does not require theme update)
+</li>
 </ul>
 </li>
 </ul>
