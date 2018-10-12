@@ -43,11 +43,11 @@ https://github.com/mreishman/Log-Hog/compare/5.2...mreishman:6.0
 
 ![Progress](http://progressed.io/bar/60?title=In_Progress)
 
-Initial progress has started on the 6.0 branch
+Main development of 6.0 is in progress
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3517141
 
-Currently scheduled for beta release late Oct. / early Nov.
+Currently scheduled for beta release between Oct. 29th and Nov. 5th
 
 Currently scheduled for full release Nov. 26th.
 
