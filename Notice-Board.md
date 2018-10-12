@@ -19,6 +19,11 @@ Accepting new feature requests to milestone 6.1 tag
 5.1.3 Will be the last 5.1.x version (bar major bugs)
 
 
+## 5.1.4
+
+Possibly, see bug fixes in release notes in progress
+
+
 ## 5.2
 ![Progress](http://progressed.io/bar/100?title=beta)
 
