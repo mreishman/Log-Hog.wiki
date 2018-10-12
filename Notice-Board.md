@@ -41,7 +41,7 @@ This is planned (if needed) for bug fixes for the 5.2 branch
 
 https://github.com/mreishman/Log-Hog/compare/5.2...mreishman:6.0
 
-![Progress](http://progressed.io/bar/50?title=In_Progress)
+![Progress](http://progressed.io/bar/60?title=In_Progress)
 
 Initial progress has started on the 6.0 branch
 
@@ -50,6 +50,13 @@ https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3517141
 Currently scheduled for beta release late Oct. / early Nov.
 
 Currently scheduled for full release Nov. 26th.
+
+
+## 6.0.1
+
+![Progress](http://progressed.io/bar/0?title=planning)
+
+This is planned (if needed) for bug fixes for the 6.0 branch
 
 
 
