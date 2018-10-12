@@ -13,13 +13,13 @@ Accepting new feature requests to milestone 6.1 tag
 
 
 
-## 5.1.3
+### 5.1.3
 ![Progress](http://progressed.io/bar/100?title=complete)
 
 5.1.3 Will be the last 5.1.x version (bar major bugs)
 
 
-## 5.1.4
+### 5.1.4
 
 Possibly, see bug fixes in release notes in progress
 
@@ -36,13 +36,13 @@ Stable version of 5.2 is scheduled for release on Oct. 29th
 (Only changes to this branch will now be bug fixes specifically from 5.2)
 
 
-## 5.2.1
+### 5.2.1
 
 ![Progress](http://progressed.io/bar/0?title=planning)
 
 This is planned (if needed) for bug fixes for the 5.2 branch
 
-## 6.0
+# 6.0
 
 https://github.com/mreishman/Log-Hog/compare/5.2...mreishman:6.0
 
@@ -57,7 +57,7 @@ Currently scheduled for beta release between Oct. 29th and Nov. 5th
 Currently scheduled for full release Nov. 26th.
 
 
-## 6.0.1
+### 6.0.1
 
 ![Progress](http://progressed.io/bar/0?title=planning)
 
