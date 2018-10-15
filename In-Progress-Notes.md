@@ -38,11 +38,6 @@ Customize folder color schemes, add and edit new color schemes for files and fol
 <li>
 Save current layout as on load layout from index page
 </li>
-</ul>
-</li>
-<li>
-Bug Fixes
-<ul>
 <li>
 Merged update / update notice icons together for somewhat cleaner look
 </li>
@@ -55,6 +50,11 @@ Changed loading method for javascript, adding in better error detection
 <li>
 More images now loaded on-demand (less images in initial load, of which some were not needed - determined by custom settings)
 </li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
 <li>
 Small style changes to updater
 </li>
