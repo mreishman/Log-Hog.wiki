@@ -14,6 +14,9 @@ Fixed issue with search by title and initial load log logic
 <li>
 Fixed small issue that could occur when switching logs
 </li>
+<li>
+possible fix for update check errors, main fix in 5.2
+</li>
 </ul>
 </li>
 </ul>
