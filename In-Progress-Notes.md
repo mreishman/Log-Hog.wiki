@@ -11,6 +11,9 @@ Bug Fixes
 <li>
 Fixed issue with search by title and initial load log logic
 </li>
+<li>
+Fixed small issue that could occur when switching logs
+</li>
 </ul>
 </li>
 </ul>
