@@ -102,6 +102,9 @@ Fixed bug with drop-down toggles showing sub content incorrectly on a value of t
 <li>
 Better versioning for js and css (not same, so versioning js does not require theme update)
 </li>
+<li>
+Now shows + in notification count if update is greater than max number of lines shown
+</li>
 </ul>
 </li>
 </ul>
