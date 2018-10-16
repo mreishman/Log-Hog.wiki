@@ -1,7 +1,17 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
+```
 
-### 5.1.4 ?
+'5.1.4'		=> array(
+			'branchName'	=> '5.1.4Update',
+			'releaseNotes'	=> "<ul><li>Bug Fixes<ul><li>Fixed issue with search by title and initial load log logic</li><li>Fixed small issue that could occur when switching logs</li><li>possible fix for update check errors, main fix in 5.2</li></ul></li></ul>"
+		),
+
+
+```
+
+
+### 5.1.4
 
 
 <ul>
