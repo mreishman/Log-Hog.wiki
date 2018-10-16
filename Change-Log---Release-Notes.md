@@ -1,3 +1,26 @@
+### 5.1.4
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed issue with search by title and initial load log logic
+</li>
+<li>
+Fixed small issue that could occur when switching logs
+</li>
+<li>
+possible fix for update check errors, main fix in 5.2
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
 ### 5.1.3
 
 
