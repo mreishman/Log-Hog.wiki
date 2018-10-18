@@ -13,16 +13,10 @@ Accepting new feature requests to milestone 6.1 tag
 
 
 
-### 5.1.3
-![Progress](http://progressed.io/bar/100?title=complete)
-
-5.1.3 Current Release of 5.1.x
-
-
 ### 5.1.4
-![Progress](http://progressed.io/bar/90?title=write_update)
+![Progress](http://progressed.io/bar/100?title=write_update)
 
-5.1.4 Will be the last 5.1.x version (bar major bugs)
+5.1.4 Current Release (And 99% sure it's the last release)  of 5.1.x
 
 
 ## 5.2
@@ -47,7 +41,7 @@ This is planned (if needed) for bug fixes for the 5.2 branch
 
 https://github.com/mreishman/Log-Hog/compare/5.2...mreishman:6.0
 
-![Progress](http://progressed.io/bar/60?title=In_Progress)
+![Progress](http://progressed.io/bar/70?title=In_Progress)
 
 Main development of 6.0 is in progress
 
