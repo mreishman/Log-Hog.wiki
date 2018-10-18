@@ -70,3 +70,19 @@ https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
 Currently scheduled for beta release late Nov. / early Dec.
 
 Currently scheduled for full release Dec. 24th / 31st.
+
+
+### 6.1.1
+
+![Progress](http://progressed.io/bar/0?title=planning)
+
+This is planned (if needed) for bug fixes for the 6.1 branch
+
+
+
+
+## 6.2
+
+![Progress](http://progressed.io/bar/0?title=planning)
+
+-- Insert text about update here --
