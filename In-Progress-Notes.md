@@ -78,6 +78,9 @@ More changes to experimental feature log formatting (For version 7.0)
 <li>
 Moved multi-log quick settings to sidebar (along with new one log toggle). Changed icon to more generic icon
 </li>
+<li>
+Added back option to show groups dropdown in header (and not hidden under filter tab, false by default)
+</li>
 </ul>
 </li>
 <li>
