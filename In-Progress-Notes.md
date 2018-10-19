@@ -57,6 +57,9 @@ Fixed bug with drop-down toggles not showing sometimes on first load (only for c
 <li>
 Fixed bug with popup custom settings not showing up correctly if set
 </li>
+<li>
+Fixed bug with selecting logs before logs loaded causing no log display error
+</li>
 </ul>
 </li>
 </ul>
