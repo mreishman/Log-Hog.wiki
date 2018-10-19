@@ -60,6 +60,9 @@ Fixed bug with popup custom settings not showing up correctly if set
 <li>
 Fixed bug with selecting logs before logs loaded causing no log display error
 </li>
+<li>
+Fixed bug when trying to delete specific logs
+</li>
 </ul>
 </li>
 </ul>
