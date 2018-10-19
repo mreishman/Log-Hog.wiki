@@ -70,6 +70,9 @@ Fixed bug with popup custom settings not showing up correctly if set
 Features
 <ul>
 <li>
+Added a new tab for oneLog (grouping of new additions to logs in one log)
+</li>
+<li>
 Initial loading looks better (added progress bar to file loading)
 </li>
 <li>
