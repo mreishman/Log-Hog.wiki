@@ -63,6 +63,9 @@ Fixed bug with selecting logs before logs loaded causing no log display error
 <li>
 Fixed bug when trying to delete specific logs
 </li>
+<li>
+Fixed bug when trying to clear specific logs
+</li>
 </ul>
 </li>
 </ul>
