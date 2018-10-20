@@ -85,4 +85,8 @@ This is planned (if needed) for bug fixes for the 6.1 branch
 
 ![Progress](http://progressed.io/bar/0?title=planning)
 
--- Insert text about update here --
+https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679795
+
+Currently scheduled for beta release late Dec. / early Jan.
+
+Currently scheduled for full release Jan. 28th
