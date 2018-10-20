@@ -24,7 +24,7 @@ Accepting new feature requests to milestone 6.1 tag
 
 Beta 1 Released
 
-Beta 2 scheduled for release between 15th to 22nd (https://github.com/mreishman/Log-Hog/compare/v5.1.9...5.2)
+Beta 2 Released
 
 Stable version of 5.2 is scheduled for release on Oct. 29th
 
