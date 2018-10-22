@@ -66,6 +66,9 @@ Fixed bug when trying to delete specific logs
 <li>
 Fixed bug when trying to clear specific logs
 </li>
+<li>
+Possible bugfix for getting update line numbers in js
+</li>
 </ul>
 </li>
 </ul>
