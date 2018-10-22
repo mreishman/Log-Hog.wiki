@@ -41,9 +41,9 @@ This is planned (if needed) for bug fixes for the 5.2 branch
 
 https://github.com/mreishman/Log-Hog/compare/5.2...mreishman:6.0
 
-![Progress](http://progressed.io/bar/70?title=In_Progress)
+![Progress](http://progressed.io/bar/90?title=Bug_Fixes)
 
-Main development of 6.0 is in progress
+Main development of 6.0 is finished, now just bug fixes / exp feature changes
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3517141
 
