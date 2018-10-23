@@ -83,6 +83,17 @@ Features
 <ul>
 <li>
 Added a new tab for oneLog (grouping of new additions to logs in one log)
+<ul>
+<li>
+Have all changes to logs visible in one log like window
+</li>
+<li>
+Click on log titles to open up that log in a side by side view
+</li>
+<li>
+Can be disabled or hidden in settings
+</li>
+</ul>
 </li>
 <li>
 Initial loading looks better (added progress bar to file loading)
