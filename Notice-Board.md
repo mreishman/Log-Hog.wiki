@@ -10,7 +10,7 @@ Current Develop: 6.0
 Current Planning: 6.1
 Accepting new feature requests to milestone 6.1 tag
 
-Current Planning: 6.2
+Next Planning: 6.2
 Accepting new feature requests to milestone 6.2 tag
 
 
