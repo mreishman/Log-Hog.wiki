@@ -96,6 +96,9 @@ Moved multi-log quick settings to sidebar (along with new one log toggle). Chang
 <li>
 Added back option to show groups dropdown in header (and not hidden under filter tab, false by default)
 </li>
+<li>
+Added option to show or hide log tabs in main header
+</li>
 </ul>
 </li>
 <li>
