@@ -14,13 +14,13 @@ Accepting new feature requests to milestone 6.1 tag
 
 
 ### 5.1.4
-![Progress](http://progressed.io/bar/100?title=write_update)
+![Progress](http://progressed.io/bar/100?title=finished)
 
 5.1.4 Current Release (And 99% sure it's the last release)  of 5.1.x
 
 
 ## 5.2
-![Progress](http://progressed.io/bar/100?title=beta)
+![Progress](http://progressed.io/bar/100?title=write_update)
 
 Beta 1 Released
 
@@ -43,7 +43,7 @@ https://github.com/mreishman/Log-Hog/compare/5.2...mreishman:6.0
 
 ![Progress](http://progressed.io/bar/90?title=Bug_Fixes)
 
-Main development of 6.0 is finished, now just bug fixes / exp feature changes
+Main development of 6.0 is finished, now just bug fixes
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3517141
 
