@@ -129,6 +129,29 @@ Now shows + in notification count if update is greater than max number of lines 
 </ul>
 
 
+## 6.1
+
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 # Template 
 
