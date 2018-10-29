@@ -49,6 +49,8 @@ This is a placeholder (if needed) for bug fixes for the 6.0 branch
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
 
+https://github.com/mreishman/Log-Hog/compare/6.0...mreishman:6.1
+
 Currently scheduled for beta release late Nov. / early Dec.
 
 Currently scheduled for full release Dec. 24th / 31st.
