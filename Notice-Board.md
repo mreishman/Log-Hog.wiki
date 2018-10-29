@@ -1,45 +1,32 @@
-Current Master: 5.1.4
+Current Master: 5.2
 (current stable version)
 
-Current Freeze: 5.2
+Current Beta: 6.0
 (beta version, no new features being added, just bug fixes)
 
-Current Develop: 6.0
-(Almost finished, mainly just last minute changes / bug fixes)
-
-Current Planning: 6.1
-Accepting new feature requests to milestone 6.1 tag
+Current Develop: 6.1
+Working on features with 6.1 tag
 
 Next Planning: 6.2
 Accepting new feature requests to milestone 6.2 tag
 
 
+## 5.2 
 
-### 5.1.4
 ![Progress](http://progressed.io/bar/100?title=finished)
 
-5.1.4 Current Release (And 99% sure it's the last release)  of 5.1.x
-
-
-## 5.2
-![Progress](http://progressed.io/bar/100?title=write_update)
-
-Beta 2 Released
-
-Stable version of 5.2 is scheduled for release on Oct. 29th
-
-(Only changes to this branch will now be bug fixes specifically from 5.2)
+Current Stable Version
 
 
 ### 5.2.1
 
 ![Progress](http://progressed.io/bar/0?title=planning)
 
-This is planned (if needed) for bug fixes for the 5.2 branch
+This is a placeholder (if needed) for bug fixes for the 5.2 branch
 
 
 # 6.0
-![Progress](http://progressed.io/bar/90?title=Bug_Fixes)
+![Progress](http://progressed.io/bar/99?title=Write_Beta_Update)
 
 Main development of 6.0 is finished, now just bug fixes
 
