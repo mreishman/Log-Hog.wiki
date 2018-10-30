@@ -89,7 +89,21 @@ Now shows + in notification count if update is greater than max number of lines 
 Features
 <ul>
 <li>
-...
+New notification system
+<ul>
+<li>
+Notification screen is now full screen
+</li>
+<li>
+Condensed the main menu bar by moving notification counter inside badge and over main menu icon
+</li>
+<li>
+Clicking on notification badge opens notification panel (right click for shortcut for clear all notifications)
+</li>
+<li>
+Option to hide notification page on main menu (hidden by default)
+</li>
+</ul>
 </li>
 </ul>
 </li>
