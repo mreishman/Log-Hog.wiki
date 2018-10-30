@@ -18,6 +18,9 @@ Bug Fixes
 <li>
 Fixed bug with main menu full screen on smaller screens adding padding to height when there is no menu
 </li>
+<li>
+Fixed bug with right clicks not always triggering right click menu on log titles in header
+</li>
 </ul>
 </li>
 </ul>
