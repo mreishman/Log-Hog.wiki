@@ -1,6 +1,28 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
 
+### 5.2.1
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with main menu full screen on smaller screens adding padding to height when there is no menu
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 # 6.0
 
