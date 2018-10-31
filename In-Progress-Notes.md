@@ -103,6 +103,12 @@ Clicking on notification badge opens notification panel (right click for shortcu
 <li>
 Option to hide notification page on main menu (hidden by default)
 </li>
+<li>
+Added view status (read / unread notifications)
+</li>
+<li>
+Option to only show notification count for unread messages (true by default)
+</li>
 </ul>
 </li>
 </ul>
