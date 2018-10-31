@@ -20,7 +20,7 @@ Current Stable Version
 
 ### 5.2.1
 
-![Progress](http://progressed.io/bar/0?title=planning)
+![Progress](http://progressed.io/bar/33?title=In_Progress)
 
 This is a placeholder (if needed) for bug fixes for the 5.2 branch
 
@@ -45,7 +45,7 @@ This is a placeholder (if needed) for bug fixes for the 6.0 branch
 
 ## 6.1
 
-![Progress](http://progressed.io/bar/13?title=In_Progress)
+![Progress](http://progressed.io/bar/33?title=In_Progress)
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
 
