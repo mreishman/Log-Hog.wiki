@@ -114,6 +114,9 @@ Option to only show notification count for unread messages (true by default)
 </li>
 </ul>
 </li>
+<li>
+Added view button for locally installed addons on addon page 
+</li>
 </ul>
 </li>
 <li>
