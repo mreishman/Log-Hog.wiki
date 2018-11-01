@@ -115,7 +115,7 @@ Added view button for locally installed addons on addon page
 Bug Fixes
 <ul>
 <li>
-...
+Notifications now show proper log name (same as log tab) instead of just short name
 </li>
 </ul>
 </li>
