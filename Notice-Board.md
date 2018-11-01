@@ -20,9 +20,9 @@ Current Stable Version
 
 ### 5.2.1
 
-![Progress](http://progressed.io/bar/33?title=In_Progress)
+![Progress](http://progressed.io/bar/100?title=In_Progress)
 
-This is a placeholder (if needed) for bug fixes for the 5.2 branch
+bug fixes for the 5.2 branch, update probably for Nov 5th
 
 
 # 6.0
@@ -30,7 +30,7 @@ This is a placeholder (if needed) for bug fixes for the 5.2 branch
 
 Main development of 6.0 is finished, now just bug fixes
 
-Currently scheduled for beta release between Oct. 29th and Nov. 5th
+Currently scheduled for beta release between Nov 3rd and Nov. 5th
 
 Currently scheduled for full release Nov. 26th.
 
@@ -45,7 +45,7 @@ This is a placeholder (if needed) for bug fixes for the 6.0 branch
 
 ## 6.1
 
-![Progress](http://progressed.io/bar/33?title=In_Progress)
+![Progress](http://progressed.io/bar/40?title=In_Progress)
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
 
