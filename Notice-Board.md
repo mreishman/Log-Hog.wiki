@@ -1,4 +1,4 @@
-Current Master: 5.2
+Current Master: 5.2.1
 (current stable version)
 
 Current Beta: 6.0
@@ -11,18 +11,11 @@ Next Planning: 6.2
 Accepting new feature requests to milestone 6.2 tag
 
 
-## 5.2 
+## 5.2.1 
 
 ![Progress](http://progressed.io/bar/100?title=finished)
 
 Current Stable Version
-
-
-### 5.2.1
-
-![Progress](http://progressed.io/bar/100?title=In_Progress)
-
-bug fixes for the 5.2 branch, update probably for Nov 5th
 
 
 # 6.0
