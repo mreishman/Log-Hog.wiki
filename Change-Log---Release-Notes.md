@@ -1,4 +1,27 @@
 
+### 5.2.1
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with main menu full screen on smaller screens adding padding to height when there is no menu
+</li>
+<li>
+Fixed bug with right clicks not always triggering right click menu on log titles in header
+</li>
+<li>
+Fixed bug with saving log layouts needing refresh before working
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
 ## 5.2
 
 <ul>
