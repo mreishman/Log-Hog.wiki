@@ -18,6 +18,7 @@ Accepting new feature requests to milestone 6.2 tag
 Current Stable Version
 
 
+
 # 6.0
 ![Progress](http://progressed.io/bar/99?title=Write_Beta_Update)
 
@@ -26,13 +27,6 @@ Main development of 6.0 is finished, now just bug fixes
 Currently scheduled for beta release between Nov 3rd and Nov. 5th
 
 Currently scheduled for full release Nov. 26th.
-
-
-### 6.0.1
-
-![Progress](http://progressed.io/bar/0?title=planning)
-
-This is a placeholder (if needed) for bug fixes for the 6.0 branch
 
 
 
@@ -49,12 +43,6 @@ Currently scheduled for beta release late Nov. / early Dec.
 Currently scheduled for full release Dec. 24th / 31st.
 
 
-### 6.1.1
-
-![Progress](http://progressed.io/bar/0?title=planning)
-
-This is a placeholder (if needed) for bug fixes for the 6.1 branch
-
 
 ## 6.2
 
@@ -65,10 +53,3 @@ https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679795
 Currently scheduled for beta release late Dec. / early Jan.
 
 Currently scheduled for full release Jan. 28th
-
-
-### 6.2.1
-
-![Progress](http://progressed.io/bar/0?title=planning)
-
-This is a placeholder (if needed) for bug fixes for the 6.2 branch
