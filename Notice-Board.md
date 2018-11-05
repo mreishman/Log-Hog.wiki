@@ -20,11 +20,11 @@ Current Stable Version
 
 
 # 6.0
-![Progress](http://progressed.io/bar/99?title=Test_Beta_Update)
+![Progress](http://progressed.io/bar/100?title=Beta)
 
 Main development of 6.0 is finished, now just bug fixes
 
-Beta 1 Released Nov 5'th https://github.com/mreishman/Log-Hog/releases/tag/v5.9.0
+Beta 1:  Released Nov 5'th https://github.com/mreishman/Log-Hog/releases/tag/v5.9.0
 
 Currently scheduled for full release Nov. 26th.
 
