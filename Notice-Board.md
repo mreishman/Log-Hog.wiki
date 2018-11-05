@@ -26,6 +26,8 @@ Main development of 6.0 is finished, now just bug fixes
 
 Beta 1:  Released Nov 5'th https://github.com/mreishman/Log-Hog/releases/tag/v5.9.0
 
+Beta 2: Planned for 10th | 17th | 24th https://github.com/mreishman/Log-Hog/compare/v5.9.0...6.0
+
 Currently scheduled for full release Nov. 26th.
 
 
