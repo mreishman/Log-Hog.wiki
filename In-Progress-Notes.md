@@ -1,5 +1,22 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
+### 5.2.2 
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with remove log from multilog function not working correctly
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
 
 # 6.0
 
