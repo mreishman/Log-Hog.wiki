@@ -13,6 +13,9 @@ Fixed bug with remove log from multilog function not working correctly
 <li>
 Fixed bug with right click accuracy on notification icon with counter
 </li>
+<li>
+Fixed bug with removing addons not properly updating text / buttons during the remove action
+</li>
 </ul>
 </li>
 </ul>
