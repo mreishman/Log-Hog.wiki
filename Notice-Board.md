@@ -21,7 +21,7 @@ Current Stable Version
 
 ## 5.2.2
 
-![Progress](http://progressed.io/bar/10?title=WIP)
+![Progress](http://progressed.io/bar/50?title=WIP)
 
 Bugfixes for 5.2
 
