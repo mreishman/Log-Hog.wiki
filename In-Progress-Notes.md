@@ -10,6 +10,9 @@ Bug Fixes
 <li>
 Fixed bug with remove log from multilog function not working correctly
 </li>
+<li>
+Fixed bug with right click accuracy on notification icon with counter
+</li>
 </ul>
 </li>
 </ul>
