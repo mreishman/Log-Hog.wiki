@@ -16,6 +16,12 @@ Fixed bug with right click accuracy on notification icon with counter
 <li>
 Fixed bug with removing addons not properly updating text / buttons during the remove action
 </li>
+<li>
+Fixed bug for selecting the same log more than once for a log load layout
+</li>
+<li>
+Shows correct message when there are no logs to select (in log load layout)
+</li>
 </ul>
 </li>
 </ul>
