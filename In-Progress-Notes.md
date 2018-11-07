@@ -106,6 +106,15 @@ Added view status (read / unread notifications)
 <li>
 Option to only show notification count for unread messages (true by default)
 </li>
+<li>
+Separated notifications into groups (read / unread)
+</li>
+<li>
+Added notification previews (shows part of log added in notification)
+</li>
+<li>
+Added inline notification alerts (with actions to view / close)
+</li>
 </ul>
 </li>
 <li>
