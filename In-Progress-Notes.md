@@ -22,6 +22,9 @@ Fixed bug for selecting the same log more than once for a log load layout
 <li>
 Shows correct message when there are no logs to select (in log load layout)
 </li>
+<li>
+Fixed bug with save of log load layout not working correctly if nothing was previously saved
+</li>
 </ul>
 </li>
 </ul>
