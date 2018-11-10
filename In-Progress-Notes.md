@@ -1,34 +1,5 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
-### 5.2.2 
-
-
-<ul>
-<li>
-Bug Fixes
-<ul>
-<li>
-Fixed bug with remove log from multilog function not working correctly
-</li>
-<li>
-Fixed bug with right click accuracy on notification icon with counter
-</li>
-<li>
-Fixed bug with removing addons not properly updating text / buttons during the remove action
-</li>
-<li>
-Fixed bug for selecting the same log more than once for a log load layout
-</li>
-<li>
-Shows correct message when there are no logs to select (in log load layout)
-</li>
-<li>
-Fixed bug with save of log load layout not working correctly if nothing was previously saved
-</li>
-</ul>
-</li>
-</ul>
-
 
 
 
