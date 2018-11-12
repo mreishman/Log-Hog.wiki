@@ -11,21 +11,11 @@ Next Planning: 6.2
 Accepting new feature requests to milestone 6.2 tag
 
 
-## 5.2.1 
+## 5.2.2
 
 ![Progress](http://progressed.io/bar/100?title=finished)
 
 Current Stable Version
-
-
-
-## 5.2.2
-
-![Progress](http://progressed.io/bar/50?title=WIP)
-
-Bugfixes for 5.2
-
-Schedule for release 10th || 17th
 
 
 
@@ -37,7 +27,7 @@ Main development of 6.0 is finished, now just bug fixes
 
 Beta 1:  Released Nov 5'th https://github.com/mreishman/Log-Hog/releases/tag/v5.9.0
 
-Beta 2: Planned for 10th || 17th || 24th https://github.com/mreishman/Log-Hog/compare/v5.9.0...6.0
+Beta 2: Released
 
 Currently scheduled for full release Nov. 26th.
 
@@ -45,7 +35,7 @@ Currently scheduled for full release Nov. 26th.
 
 ## 6.1
 
-![Progress](http://progressed.io/bar/40?title=In_Progress)
+![Progress](http://progressed.io/bar/65?title=In_Progress)
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
 
