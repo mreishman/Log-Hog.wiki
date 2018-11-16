@@ -100,6 +100,12 @@ Added inline notification alerts (with actions to view / close)
 <li>
 Added view button for locally installed addons on addon page 
 </li>
+<li>
+More changes to experimental feature log formatting (For version 7.0)
+</li>
+<li>
+Added option for clear all logs action to also clear data from oneLog
+</li>
 </ul>
 </li>
 <li>
@@ -107,6 +113,9 @@ Bug Fixes
 <ul>
 <li>
 Notifications now show proper log name (same as log tab) instead of just short name
+</li>
+<li>
+Added message to updater image if not loading
 </li>
 </ul>
 </li>
