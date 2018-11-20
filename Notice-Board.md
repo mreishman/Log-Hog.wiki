@@ -1,14 +1,17 @@
-Current Master: 5.2.1
+Current Master: 5.2.2
 (current stable version)
 
 Current Beta: 6.0
 (beta version, no new features being added, just bug fixes)
 
 Current Develop: 6.1
-Working on features with 6.1 tag
+Wrapping up development, mainly just bugfixes now
 
 Next Planning: 6.2
 Accepting new feature requests to milestone 6.2 tag
+
+Next Next Planning: 7.0
+Accepting new feature requests to milestone 7.0 tag
 
 
 ## 5.2.2
@@ -35,11 +38,11 @@ Currently scheduled for full release Nov. 26th.
 
 ## 6.1
 
-![Progress](http://progressed.io/bar/65?title=In_Progress)
-
-https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679794
+![Progress](http://progressed.io/bar/95?title=Bug_Fixes)
 
 https://github.com/mreishman/Log-Hog/compare/6.0...mreishman:6.1
+
+Readying for Beta 1 Release
 
 Currently scheduled for beta release late Nov. / early Dec.
 
@@ -56,3 +59,14 @@ https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679795
 Currently scheduled for beta release late Dec. / early Jan.
 
 Currently scheduled for full release Jan. 28th
+
+
+## 7.0
+
+![Progress](http://progressed.io/bar/0?title=planning)
+
+The burndown isn't much help for this one because of the vagueness of the issues for this release
+
+Currently scheduled for beta release late Jan. / early Feb.
+
+Currently scheduled for full release Feb. 25th
