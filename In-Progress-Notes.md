@@ -53,6 +53,9 @@ Better versioning for js and css (not same, so versioning js does not require th
 <li>
 Now shows + in notification count if update is greater than max number of lines shown
 </li>
+<li>
+Fixed bug with grep in poll logic
+</li>
 </ul>
 </li>
 </ul>
