@@ -120,6 +120,9 @@ Added message to updater image if not loading
 <li>
 Added logic for deleting old files from past updates
 </li>
+<li>
+Passes through try catch exception on poll errors in response
+</li>
 </ul>
 </li>
 </ul>
