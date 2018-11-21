@@ -117,6 +117,9 @@ Notifications now show proper log name (same as log tab) instead of just short n
 <li>
 Added message to updater image if not loading
 </li>
+<li>
+Added logic for deleting old files from past updates
+</li>
 </ul>
 </li>
 </ul>
