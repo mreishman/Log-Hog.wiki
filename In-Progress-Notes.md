@@ -71,6 +71,32 @@ Passes through try catch exception on poll errors in response
 </li>
 </ul>
 
+## 6.2
+
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+Moved filters to sidebar, cleaning up look of header menu
+</li>
+<li>
+Added options for open locations when clicking on logs in oneLog
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 
 # Template 
