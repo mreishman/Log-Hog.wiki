@@ -11,6 +11,9 @@ Bug Fixes
 <li>
 Fixed issue where clear backup files could show up when backup files were disabled
 </li>
+<li>
+Fixed issue where theme css was always loading from local/default
+</li>
 </ul>
 </li>
 </ul>
