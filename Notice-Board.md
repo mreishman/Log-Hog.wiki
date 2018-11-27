@@ -18,6 +18,13 @@ Accepting new feature requests to milestone 7.0 tag
 Current Stable Version
 
 
+### 6.0.1
+
+![Progress](http://progressed.io/bar/5?title=in_progress)
+
+Bugfixes for 6.0 
+
+
 ## 6.1
 
 ![Progress](http://progressed.io/bar/99?title=Bug_Fixes)
