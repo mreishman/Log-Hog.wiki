@@ -17,6 +17,9 @@ Fixed issue where theme css was always loading from local/default
 <li>
 Fixed small style issues with id in multilog sidebar
 </li>
+<li>
+Fixed setup page 5 with addon install
+</li>
 </ul>
 </li>
 </ul>
