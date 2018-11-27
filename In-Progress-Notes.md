@@ -14,6 +14,9 @@ Fixed issue where clear backup files could show up when backup files were disabl
 <li>
 Fixed issue where theme css was always loading from local/default
 </li>
+<li>
+Fixed small style issues with id in multilog sidebar
+</li>
 </ul>
 </li>
 </ul>
