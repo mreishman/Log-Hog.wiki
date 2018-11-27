@@ -1,6 +1,21 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
 
+### 6.0.1
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed issue where clear backup files could show up when backup files were disabled
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 ## 6.1
 
