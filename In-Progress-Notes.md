@@ -23,6 +23,9 @@ Fixed setup page 5 with addon install
 <li>
 Fixed bug where in color scheme editor
 </li>
+<li>
+Fixed bug with history dropdown and show/hide text not switching correctly
+</li>
 </ul>
 </li>
 </ul>
