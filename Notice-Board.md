@@ -7,7 +7,7 @@ Current Beta: 6.1
 Current Develop: 6.2
 Current branch being worked on
 
-Next Next Planning: 7.0
+Next Planning: 7.0
 Accepting new feature requests to milestone 7.0 tag
 
 
