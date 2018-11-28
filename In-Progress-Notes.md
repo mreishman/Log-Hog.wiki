@@ -97,6 +97,9 @@ Added logic for deleting old files from past updates
 <li>
 Passes through try catch exception on poll errors in response
 </li>
+<li>
+Fixed some display issues with images on whats new page
+</li>
 </ul>
 </li>
 </ul>
