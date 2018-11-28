@@ -24,6 +24,8 @@ Current Stable Version
 
 Bugfixes for 6.0 
 
+Scheduled for release Dec 3rd / Dec 10th
+
 
 ## 6.1
 
