@@ -20,6 +20,9 @@ Fixed small style issues with id in multilog sidebar
 <li>
 Fixed setup page 5 with addon install
 </li>
+<li>
+Fixed bug where in color scheme editor
+</li>
 </ul>
 </li>
 </ul>
