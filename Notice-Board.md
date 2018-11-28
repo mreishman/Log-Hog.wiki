@@ -20,20 +20,18 @@ Current Stable Version
 
 ### 6.0.1
 
-![Progress](http://progressed.io/bar/5?title=in_progress)
+![Progress](http://progressed.io/bar/75?title=in_progress)
 
 Bugfixes for 6.0 
 
 
 ## 6.1
 
-![Progress](http://progressed.io/bar/99?title=Bug_Fixes)
+![Progress](http://progressed.io/bar/100?title=Beta)
 
-https://github.com/mreishman/Log-Hog/compare/6.0...mreishman:6.1
+Beta 1 Released Nov 27th
 
-Readying for Beta 1 Release
-
-Currently scheduled for beta release late Nov 27 / 28
+Beta 2 Schedule for release Dec 10th / 17th
 
 Currently scheduled for full release Dec. 24th / 31st.
 
@@ -41,7 +39,9 @@ Currently scheduled for full release Dec. 24th / 31st.
 
 ## 6.2
 
-![Progress](http://progressed.io/bar/0?title=in_progress)
+![Progress](http://progressed.io/bar/5?title=in_progress)
+
+https://github.com/mreishman/Log-Hog/compare/6.1...mreishman:6.2
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679795
 
