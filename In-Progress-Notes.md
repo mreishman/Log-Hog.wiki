@@ -26,6 +26,15 @@ Fixed bug where in color scheme editor
 <li>
 Fixed bug with history dropdown and show/hide text not switching correctly
 </li>
+<li>
+Fixed bug with initial load if no logs visible
+</li>
+<li>
+Fixed bug with config file loading incorrectly for time format (from exp features)
+</li>
+<li>
+Fixed bug with menu and other apps showing up if none installed
+</li>
 </ul>
 </li>
 </ul>
