@@ -1,3 +1,44 @@
+### 6.0.1
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed issue where clear backup files could show up when backup files were disabled
+</li>
+<li>
+Fixed issue where theme css was always loading from local/default
+</li>
+<li>
+Fixed small style issues with id in multilog sidebar
+</li>
+<li>
+Fixed setup page 5 with addon install
+</li>
+<li>
+Fixed bug where in color scheme editor
+</li>
+<li>
+Fixed bug with history dropdown and show/hide text not switching correctly
+</li>
+<li>
+Fixed bug with initial load if no logs visible
+</li>
+<li>
+Fixed bug with config file loading incorrectly for time format (from exp features)
+</li>
+<li>
+Fixed bug with menu and other apps showing up if none installed
+</li>
+</ul>
+</li>
+</ul>
+
+
+
+
 # 6.0
 
 <ul>
