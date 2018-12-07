@@ -113,6 +113,9 @@ Hides save button when no changes, option to force show
 <li>
 Adds right click option to clear alert on log tabs
 </li>
+<li>
+Fixes some right click issues with group name in log tab
+</li>
 </ul>
 </li>
 </ul>
