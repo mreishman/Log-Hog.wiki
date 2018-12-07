@@ -70,6 +70,9 @@ Passes through try catch exception on poll errors in response
 <li>
 Fixed some display issues with images on whats new page
 </li>
+<li>
+Onelog references are now hidden on settings page and index settings bar when disabled
+</li>
 </ul>
 </li>
 </ul>
@@ -87,6 +90,72 @@ Moved filters to sidebar, cleaning up look of header menu
 <li>
 Added options for open locations when clicking on logs in oneLog
 </li>
+<li>
+Added options to disable filters
+</li>
+<li>
+Added right click menu to addons (to either open in new window, or iframe)
+</li>
+<li>
+Addons now open in new tab (with view button, or if iframe is disabled)
+</li>
+<li>
+Added oneLog style options
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Hides save button when no changes, option to force show
+</li>
+</ul>
+</li>
+</ul>
+
+
+# 7.0
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+Added new log formatting options:
+<ul>
+<li>
+Log format separates time and content into two columns
+<ul>
+<li>
+Option to enable / disable
+</li>
+<li>
+Format all log times into standard format (with custom options for timestamps)
+</li>
+</ul>
+</li>
+<li>
+Message formatting
+<ul>
+<li>
+Auto formats json encoded log content into table display
+</li>
+<li>
+PHP info messages formated in table display
+</li>
+</ul>
+</li>
+<li>
+Linked Files
+<ul>
+<li>
+When files are referenced in logs, a snippet of that file is displayed below
+</li>
+</ul>
+</li>
+</ul>
+</li>
 </ul>
 </li>
 <li>
@@ -98,7 +167,6 @@ Bug Fixes
 </ul>
 </li>
 </ul>
-
 
 
 
