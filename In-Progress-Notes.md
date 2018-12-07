@@ -110,6 +110,9 @@ Bug Fixes
 <li>
 Hides save button when no changes, option to force show
 </li>
+<li>
+Adds right click option to clear alert on log tabs
+</li>
 </ul>
 </li>
 </ul>
