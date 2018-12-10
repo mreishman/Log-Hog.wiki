@@ -76,6 +76,9 @@ Onelog references are now hidden on settings page and index settings bar when di
 <li>
 Fixed bug with restore and trying to run updates
 </li>
+<li>
+One log opening logs now checks if already visible
+</li>
 </ul>
 </li>
 </ul>
