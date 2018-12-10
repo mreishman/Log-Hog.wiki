@@ -73,6 +73,9 @@ Fixed some display issues with images on whats new page
 <li>
 Onelog references are now hidden on settings page and index settings bar when disabled
 </li>
+<li>
+Fixed bug with restore and trying to run updates
+</li>
 </ul>
 </li>
 </ul>
@@ -102,17 +105,17 @@ Addons now open in new tab (with view button, or if iframe is disabled)
 <li>
 Added oneLog style options
 </li>
+<li>
+Hides save button if no changes detected (can be turned off in settings)
+</li>
+<li>
+Added right click to log tabs to clear alert for specific log
+</li>
 </ul>
 </li>
 <li>
 Bug Fixes
 <ul>
-<li>
-Hides save button when no changes, option to force show
-</li>
-<li>
-Adds right click option to clear alert on log tabs
-</li>
 <li>
 Fixes some right click issues with group name in log tab
 </li>
