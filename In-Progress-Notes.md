@@ -45,10 +45,10 @@ Added inline notification alerts (with actions to view / close)
 Added view button for locally installed addons on addon page 
 </li>
 <li>
-More changes to experimental feature log formatting (For version 7.0)
+Added option for clear all logs action to also clear data from oneLog
 </li>
 <li>
-Added option for clear all logs action to also clear data from oneLog
+More changes to experimental feature log formatting (For version 7.0)
 </li>
 </ul>
 </li>
@@ -120,6 +120,9 @@ Added close button to log when clicking log in oneLog if a new window is generat
 <li>
 Added sidebar menu for selecting logs on a per window basis without top menu bar
 </li>
+<li>
+More changes to experimental feature log formatting (For version 7.0)
+</li>
 </ul>
 </li>
 <li>
@@ -127,6 +130,9 @@ Bug Fixes
 <ul>
 <li>
 Fixes some right click issues with group name in log tab
+</li>
+<li>
+Fixes issue with backslash not being escaped properly in log format
 </li>
 </ul>
 </li>
