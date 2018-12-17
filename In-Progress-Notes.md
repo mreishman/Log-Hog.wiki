@@ -121,6 +121,9 @@ Added close button to log when clicking log in oneLog if a new window is generat
 Added sidebar menu for selecting logs on a per window basis without top menu bar
 </li>
 <li>
+Some small style changes
+</li>
+<li>
 More changes to experimental feature log formatting (For version 7.0)
 </li>
 </ul>
