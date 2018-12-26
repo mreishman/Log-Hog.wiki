@@ -1,7 +1,27 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
 
+### 6.1.1
 
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with notifications not showing correctly after update notification
+</li>
+</ul>
+</li>
+</ul>
 
 
 ## 6.2
