@@ -76,6 +76,9 @@ Checks for display log content match before log refresh on manual clicks
 <li>
 Fixed poll log display logic, updated function to check if content is different
 </li>
+<li>
+Fixed issue with display not updating on filter setting change
+</li>
 </ul>
 </li>
 </ul>
