@@ -20,9 +20,9 @@ Current Stable Version
 
 ## 6.1.1
 
-![Progress](http://progressed.io/bar/10?title=WIP)
+![Progress](http://progressed.io/bar/90?title=WIP)
 
-Bug Fixes for 6.1
+Bug Fixe for 6.1
 
 
 
