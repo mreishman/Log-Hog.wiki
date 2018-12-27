@@ -70,6 +70,9 @@ Fixes some right click issues with group name in log tab
 <li>
 Fixes issue with backslash not being escaped properly in log format
 </li>
+<li>
+Checks for display log content match before log refresh on manual clicks
+</li>
 </ul>
 </li>
 </ul>
