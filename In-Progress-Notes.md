@@ -73,6 +73,9 @@ Fixes issue with backslash not being escaped properly in log format
 <li>
 Checks for display log content match before log refresh on manual clicks
 </li>
+<li>
+Fixed poll log display logic, updated function to check if content is different
+</li>
 </ul>
 </li>
 </ul>
