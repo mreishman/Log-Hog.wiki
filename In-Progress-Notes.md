@@ -79,6 +79,9 @@ Fixed poll log display logic, updated function to check if content is different
 <li>
 Fixed issue with display not updating on filter setting change
 </li>
+<li>
+Fixed bug with searching for string that include normally html escaped chars
+</li>
 </ul>
 </li>
 </ul>
