@@ -1,3 +1,19 @@
+### 6.1.1
+
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with notifications not showing correctly after update notification
+</li>
+</ul>
+</li>
+</ul>
+
+
+
 ## 6.1
 
 
