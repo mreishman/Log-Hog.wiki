@@ -1,40 +1,35 @@
-Current Master: 6.1
+Current Master: 6.1.1
 (current stable version)
 
-Current Develop: 6.2
-Current branch being worked on
+Current Beta: 6.2
+Current beta branch (no new features, just bugfixes)
 
-Next Planning: 7.0
+Current Develop: 7.0
 Accepting new feature requests to milestone 7.0 tag
 
+Next Planning: 7.1
+Accepting new feature requests to milestone 7.1 tag
 
 
 
 
-## 6.1
+
+## 6.1.1
 
 ![Progress](http://progressed.io/bar/100?title=Finished)
 
 Current Stable Version
 
 
-## 6.1.1
-
-![Progress](http://progressed.io/bar/90?title=WIP)
-
-Bug Fixe for 6.1
-
-
-
 ## 6.2
 
-![Progress](http://progressed.io/bar/95?title=in_progress)
+![Progress](http://progressed.io/bar/99?title=in_progress)
 
 https://github.com/mreishman/Log-Hog/compare/6.1...mreishman:6.2
 
 https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679795
 
-Currently scheduled for beta release late Dec. / early Jan.
+Currently scheduled for beta release late Dec. / early Jan. (just need to write update)
 
 Currently scheduled for full release Jan. 28th
 
@@ -42,8 +37,6 @@ Currently scheduled for full release Jan. 28th
 ## 7.0
 
 ![Progress](http://progressed.io/bar/0?title=planning)
-
-The burndown isn't much help for this one because of the vagueness of the issues for this release
 
 Currently scheduled for beta release late Jan. / early Feb.
 
