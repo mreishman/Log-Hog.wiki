@@ -39,7 +39,7 @@ Added close button to log when clicking log in oneLog if a new window is generat
 Added sidebar menu for selecting logs on a per window basis without top menu bar
 </li>
 <li>
-Some small style changes
+Some small style changes (moved from css to scss for editing styles, updated some theme colors in the process)
 </li>
 <li>
 More changes to experimental feature log formatting (For version 7.0)
