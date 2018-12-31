@@ -67,6 +67,9 @@ Fixed issue with display not updating on filter setting change
 <li>
 Fixed bug with searching for string that include normally html escaped chars
 </li>
+<li>
+Fixed issue with main menu not showing other app title bar (separates main menu and addon links)
+</li>
 </ul>
 </li>
 </ul>
