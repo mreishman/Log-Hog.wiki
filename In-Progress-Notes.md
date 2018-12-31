@@ -112,6 +112,9 @@ Linked Files
 <li>
 When files are referenced in logs, a snippet of that file is displayed below
 </li>
+<li>
+Shows file permissions (option to enable / disable)
+</li>
 </ul>
 </li>
 </ul>
