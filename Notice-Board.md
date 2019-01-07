@@ -23,20 +23,18 @@ Current Stable Version
 
 ## 6.2
 
-![Progress](http://progressed.io/bar/99?title=in_progress)
+![Progress](http://progressed.io/bar/100?title=Beta_1)
 
 https://github.com/mreishman/Log-Hog/compare/6.1...mreishman:6.2
 
-https://github.com/mreishman/Log-Hog#reports?report=burndown&milestoneId=3679795
-
-Currently scheduled for beta release late Dec. / early Jan. (just need to write update)
+Beta 1 Released Jan. 7th
 
 Currently scheduled for full release Jan. 28th
 
 
 ## 7.0
 
-![Progress](http://progressed.io/bar/10?title=in_progress)
+![Progress](http://progressed.io/bar/15?title=in_progress)
 
 Currently scheduled for beta release late Jan. / early Feb.
 
