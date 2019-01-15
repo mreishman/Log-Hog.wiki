@@ -103,6 +103,11 @@ Auto formats json encoded log content into table display
 </li>
 <li>
 PHP info messages formated in table display
+<ul>
+<li>
+Added more in-depth information for PHP tokens
+</li>
+</ul>
 </li>
 </ul>
 </li>
