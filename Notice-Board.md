@@ -34,7 +34,7 @@ Currently scheduled for full release Jan. 28th
 
 ## 7.0
 
-![Progress](http://progressed.io/bar/15?title=in_progress)
+![Progress](http://progressed.io/bar/50?title=in_progress)
 
 Currently scheduled for beta release late Jan. / early Feb.
 
