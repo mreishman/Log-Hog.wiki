@@ -93,6 +93,9 @@ Option to enable / disable
 <li>
 Format all log times into standard format (with custom options for timestamps)
 </li>
+<li>
+Groups same timestamps (only shows first of same timestamp)
+</li>
 </ul>
 </li>
 <li>
@@ -102,12 +105,18 @@ Message formatting
 Auto formats json encoded log content into table display
 </li>
 <li>
+Report formatting added
+</li>
+<li>
 PHP info messages formated in table display
+</li>
+</ul>
+</li>
+<li>
+More Info
 <ul>
 <li>
 Added more in-depth information for PHP tokens
-</li>
-</ul>
 </li>
 </ul>
 </li>
