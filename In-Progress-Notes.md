@@ -82,9 +82,6 @@ Fixed issue with main menu not showing other app title bar (separates main menu 
 Features
 <ul>
 <li>
-Added new log formatting options:
-<ul>
-<li>
 Changes how logs are displayed
 <ul>
 <li>
@@ -121,7 +118,7 @@ PHP info messages formated in table display
 </ul>
 </li>
 <li>
-More Info
+More Info Button
 <ul>
 <li>
 Added more in-depth information for PHP tokens
@@ -129,15 +126,13 @@ Added more in-depth information for PHP tokens
 </ul>
 </li>
 <li>
-Linked Files
+Linked Files Format
 <ul>
 <li>
 When files are referenced in logs, a snippet of that file is displayed below
 </li>
 <li>
 Shows file permissions (option to enable / disable)
-</li>
-</ul>
 </li>
 </ul>
 </li>
