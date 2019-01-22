@@ -85,11 +85,19 @@ Features
 Added new log formatting options:
 <ul>
 <li>
-Log format separates time and content into two columns
+Changes how logs are displayed
 <ul>
 <li>
-Option to enable / disable
+Toggle added in sidebar temp show/hide format
 </li>
+<li>
+Most options below can be enabled / disabled
+</li>
+</ul>
+</li>
+<li>
+Log format separates time and content into two columns
+<ul>
 <li>
 Format all log times into standard format (with custom options for timestamps)
 </li>
