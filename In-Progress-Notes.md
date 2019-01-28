@@ -19,6 +19,9 @@ Bug Fixes
 <li>
 Fixed bug with no log display not displaying correctly
 </li>
+<li>
+Fixed bug with log menu popup not working correctly when switching between different multi log windows
+</li>
 </ul>
 </li>
 </ul>
