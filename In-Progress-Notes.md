@@ -6,14 +6,6 @@ Below are notes for the current versions of Log-Hog that are in progress.
 
 <ul>
 <li>
-Features
-<ul>
-<li>
-...
-</li>
-</ul>
-</li>
-<li>
 Bug Fixes
 <ul>
 <li>
