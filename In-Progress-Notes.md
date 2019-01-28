@@ -22,6 +22,9 @@ Fixed bug with no log display not displaying correctly
 <li>
 Fixed bug with log menu popup not working correctly when switching between different multi log windows
 </li>
+<li>
+Small display change for addon manager page
+</li>
 </ul>
 </li>
 </ul>
