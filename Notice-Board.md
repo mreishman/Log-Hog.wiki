@@ -30,7 +30,7 @@ Bugfixes for 6.2
 
 ## 7.0
 
-![Progress](http://progressed.io/bar/50?title=in%20progress)
+![Progress](http://progressed.io/bar/90?title=in%20progress)
 
 Currently scheduled for beta release late Jan. / early Feb.
 
