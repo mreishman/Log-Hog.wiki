@@ -23,14 +23,14 @@ Current Stable Version
 
 ## 6.2.1
 
-![Progress](http://progressed.io/bar/10?title=in%20progress)
+![Progress](http://progressed.io/bar/95?title=in%20progress)
 
 Bugfixes for 6.2
 
 
 ## 7.0
 
-![Progress](http://progressed.io/bar/90?title=in%20progress)
+![Progress](http://progressed.io/bar/95?title=in%20progress)
 
 Currently scheduled for beta release late Jan. / early Feb.
 
