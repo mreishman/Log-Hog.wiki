@@ -1,8 +1,8 @@
-Current Master: 6.1.1
+Current Master: 6.2
 (current stable version)
 
-Current Beta: 6.2
-Current beta branch (no new features, just bugfixes)
+<s>Current Beta: 6.2
+Current beta branch (no new features, just bugfixes)</s>
 
 Current Develop: 7.0
 Accepting new feature requests to milestone 7.0 tag
@@ -14,27 +14,23 @@ Accepting new feature requests to milestone 7.1 tag
 
 
 
-## 6.1.1
+## 6.2
 
 ![Progress](http://progressed.io/bar/100?title=Finished)
 
 Current Stable Version
 
 
-## 6.2
+## 6.2.1
 
-![Progress](http://progressed.io/bar/100?title=Beta_1)
+![Progress](http://progressed.io/bar/10?title=in%20progress)
 
-https://github.com/mreishman/Log-Hog/compare/6.1...mreishman:6.2
-
-Beta 1 Released Jan. 7th
-
-Currently scheduled for full release Jan. 28th
+Bugfixes for 6.2
 
 
 ## 7.0
 
-![Progress](http://progressed.io/bar/50?title=in_progress)
+![Progress](http://progressed.io/bar/50?title=in%20progress)
 
 Currently scheduled for beta release late Jan. / early Feb.
 
