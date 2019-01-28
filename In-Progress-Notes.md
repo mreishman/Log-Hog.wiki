@@ -99,7 +99,7 @@ Shows file permissions (option to enable / disable)
 Bug Fixes
 <ul>
 <li>
-...
+Fixed bug with settings sidebar toggle not displaying correctly for not the main window
 </li>
 </ul>
 </li>
