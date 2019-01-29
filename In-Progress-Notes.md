@@ -1,30 +1,6 @@
 Below are notes for the current versions of Log-Hog that are in progress. 
 
 
-### 6.2.1
-
-
-<ul>
-<li>
-Bug Fixes
-<ul>
-<li>
-Fixed bug with no log display not displaying correctly
-</li>
-<li>
-Fixed bug with log menu popup not working correctly when switching between different multi log windows
-</li>
-<li>
-Small display change for addon manager page
-</li>
-<li>
-Update notification view button works correctly now
-</li>
-</ul>
-</li>
-</ul>
-
-
 
 
 # 7.0
