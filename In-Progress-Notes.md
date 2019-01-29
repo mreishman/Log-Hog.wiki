@@ -17,6 +17,9 @@ Fixed bug with log menu popup not working correctly when switching between diffe
 <li>
 Small display change for addon manager page
 </li>
+<li>
+Update notification view button works correctly now
+</li>
 </ul>
 </li>
 </ul>
