@@ -2,7 +2,7 @@ Current Master: 6.2.1
 (current stable version)
 
 <s>Current Beta: 6.2
-Current beta branch (no new features, just bugfixes)</s>
+(no new features, just bugfixes)</s>
 
 Next Beta: 7.0
 Need to write beta update
@@ -26,7 +26,7 @@ Current Stable Version
 
 ## 7.0
 
-![Progress](http://progressed.io/bar/95?title=in%20progress)
+![Progress](http://progressed.io/bar/99?title=in%20progress)
 
 Currently scheduled for beta release late Jan. / early Feb.
 
