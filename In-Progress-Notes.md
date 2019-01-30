@@ -80,6 +80,29 @@ Fixed small bug in updater when version number of update is longer than current 
 </ul>
 
 
+## 7.1
+
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 # Template 
 
