@@ -1,4 +1,4 @@
-Current Master: 6.2
+Current Master: 6.2.1
 (current stable version)
 
 <s>Current Beta: 6.2
@@ -14,18 +14,11 @@ Accepting new feature requests to milestone 7.1 tag
 
 
 
-## 6.2
+## 6.2.1
 
 ![Progress](http://progressed.io/bar/100?title=Finished)
 
 Current Stable Version
-
-
-## 6.2.1
-
-![Progress](http://progressed.io/bar/95?title=in%20progress)
-
-Bugfixes for 6.2
 
 
 ## 7.0
