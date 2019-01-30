@@ -4,11 +4,14 @@ Current Master: 6.2.1
 <s>Current Beta: 6.2
 Current beta branch (no new features, just bugfixes)</s>
 
-Current Develop: 7.0
-Finishing up development, just bugfixes
+Next Beta: 7.0
+Need to write beta update
 
-Next Planning: 7.1
-Accepting new feature requests to milestone 7.1 tag
+Current Develop: 7.1
+Working on current issues tagged with 7.1 milestone
+
+Next Planning: 7.2
+Accepting new feature requests to milestone 7.2 tag
 
 
 
