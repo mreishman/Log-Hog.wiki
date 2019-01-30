@@ -72,6 +72,9 @@ Bug Fixes
 <li>
 Fixed bug with settings sidebar toggle not displaying correctly for not the main window
 </li>
+<li>
+Fixed small bug in updater when version number of update is longer than current version
+</li>
 </ul>
 </li>
 </ul>
