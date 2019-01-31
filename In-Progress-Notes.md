@@ -91,7 +91,10 @@ Fixed small bug in updater when version number of update is longer than current 
 Features
 <ul>
 <li>
-...
+Added option for adding borders between log lines
+</li>
+<li>
+Added module status to error page
 </li>
 </ul>
 </li>
