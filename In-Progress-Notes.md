@@ -64,6 +64,9 @@ Shows file permissions (option to enable / disable)
 </li>
 </ul>
 </li>
+<li>
+Small change to settings page for log layouts
+</li>
 </ul>
 </li>
 <li>
