@@ -91,6 +91,14 @@ Fixed small bug in updater when version number of update is longer than current 
 Features
 <ul>
 <li>
+Filters
+<ul>
+<li>
+Option to invert search
+</li>
+</ul>
+</li>
+<li>
 Added option for adding borders between log lines
 </li>
 <li>
