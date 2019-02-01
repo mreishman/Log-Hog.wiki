@@ -96,13 +96,16 @@ Added option for adding borders between log lines
 <li>
 Added module status to error page
 </li>
+<li>
+Added right click menu to filter text field for toggle between content and title
+</li>
 </ul>
 </li>
 <li>
 Bug Fixes
 <ul>
 <li>
-...
+Right click on notification badge should trigger correctly more often
 </li>
 </ul>
 </li>
