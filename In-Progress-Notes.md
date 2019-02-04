@@ -78,6 +78,9 @@ Fixed bug with settings sidebar toggle not displaying correctly for not the main
 <li>
 Fixed small bug in updater when version number of update is longer than current version
 </li>
+<li>
+Now shows correct on hover text when hovering over images on whats new page
+</li>
 </ul>
 </li>
 </ul>
