@@ -118,6 +118,9 @@ Bug Fixes
 <li>
 Right click on notification badge should trigger correctly more often
 </li>
+<li>
+Counter for upgrade scripts in updater now show total correctly if only one
+</li>
 </ul>
 </li>
 </ul>
