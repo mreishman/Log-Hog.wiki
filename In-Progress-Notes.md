@@ -99,7 +99,13 @@ Filters
 <li>
 Option to invert search
 </li>
+<li>
+Option to only highlight search text and not entire line
+</li>
 </ul>
+</li>
+<li>
+You can now select more than one group at a time (defaults to all if none selected)
 </li>
 <li>
 Added option for adding borders between log lines
