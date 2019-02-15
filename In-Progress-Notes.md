@@ -105,7 +105,15 @@ Option to only highlight search text and not entire line
 </ul>
 </li>
 <li>
+Groups
+<ul>
+<li>
 You can now select more than one group at a time (defaults to all if none selected)
+</li>
+<li>
+Switched default back to showing in header
+</li>
+</ul>
 </li>
 <li>
 Added option for adding borders between log lines
