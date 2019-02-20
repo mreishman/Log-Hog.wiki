@@ -102,6 +102,9 @@ Option to invert search
 <li>
 Option to only highlight search text and not entire line
 </li>
+<li>
+Filter content of individual log windows
+</li>
 </ul>
 </li>
 <li>
