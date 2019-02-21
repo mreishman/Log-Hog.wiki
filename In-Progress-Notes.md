@@ -105,6 +105,9 @@ Option to only highlight search text and not entire line
 <li>
 Filter content of individual log windows
 </li>
+<li>
+Added right click menu to filter text field for toggle between content and title
+</li>
 </ul>
 </li>
 <li>
@@ -125,7 +128,7 @@ Added option for adding borders between log lines
 Added module status to error page
 </li>
 <li>
-Added right click menu to filter text field for toggle between content and title
+Added color picker for color inputs for settings
 </li>
 </ul>
 </li>
@@ -137,6 +140,9 @@ Right click on notification badge should trigger correctly more often
 </li>
 <li>
 Counter for upgrade scripts in updater now show total correctly if only one
+</li>
+<li>
+Hides group dropdown / selector if no groups
 </li>
 </ul>
 </li>
