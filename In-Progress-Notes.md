@@ -69,6 +69,29 @@ Hides group dropdown / selector if no groups
 
 
 
+## 7.2
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
+
+
 # Template 
 
 
