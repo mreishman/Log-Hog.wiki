@@ -1,11 +1,14 @@
 Current Master: 7.0
 (current stable version)
 
-Current Develop: 7.1
-Currently working on bug fixes, beta soon ish
+Current Beta: 7.1
+Just need to write update
 
-Next Planning: 7.2
-Accepting new feature requests to milestone 7.2 tag
+Current Develop: 7.2
+Currently working on issues marked with 7.2 tag
+
+Next Planning: 7.3
+Accepting new feature requests to milestone 7.3 tag
 
 
 
@@ -35,3 +38,12 @@ Currently scheduled for full release March 25th
 Currently scheduled for beta release late March. / early April.
 
 Currently scheduled for full release April 29th
+
+
+## 7.3
+
+![Progress](http://progressed.io/bar/0?title=planning)
+
+Currently scheduled for beta release late April. / early May.
+
+Currently scheduled for full release May 27th
