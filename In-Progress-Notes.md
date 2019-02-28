@@ -63,6 +63,9 @@ Counter for upgrade scripts in updater now show total correctly if only one
 <li>
 Hides group dropdown / selector if no groups
 </li>
+<li>
+Fixed button action for history dropdown
+</li>
 </ul>
 </li>
 </ul>
@@ -76,7 +79,12 @@ Hides group dropdown / selector if no groups
 Features
 <ul>
 <li>
-...
+Archive
+<ul>
+<li>
+In main menu, the history tab was added for temporary log saves / archived logs
+</li>
+</ul>
 </li>
 </ul>
 </li>
