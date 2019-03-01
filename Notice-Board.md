@@ -23,7 +23,7 @@ Accepting new feature requests to milestone 7.3 tag
 
 ## 7.1
 
-![Progress](http://progressed.io/bar/99?title=in%20progress)
+![Progress](http://progressed.io/bar/99?title=bug%20fixes)
 
 Currently scheduled for beta release late Feb. / early March.
 
@@ -33,7 +33,7 @@ Currently scheduled for full release March 25th
 
 ## 7.2
 
-![Progress](http://progressed.io/bar/0?title=planning)
+![Progress](http://progressed.io/bar/0?title=in%20progress)
 
 Currently scheduled for beta release late March. / early April.
 
