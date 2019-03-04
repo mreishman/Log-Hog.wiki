@@ -87,6 +87,9 @@ In main menu, the history tab was added for temporary log saves / archived logs
 <li>
 Added button in log window to show list of archived / temp history versions of the current selected log
 </li>
+<li>
+Added button for saving current logs to archive
+</li>
 </ul>
 </li>
 </ul>
