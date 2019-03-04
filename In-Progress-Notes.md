@@ -84,6 +84,9 @@ Archive
 <li>
 In main menu, the history tab was added for temporary log saves / archived logs
 </li>
+<li>
+Added button in log window to show list of archived / temp history versions of the current selected log
+</li>
 </ul>
 </li>
 </ul>
@@ -92,7 +95,7 @@ In main menu, the history tab was added for temporary log saves / archived logs
 Bug Fixes
 <ul>
 <li>
-...
+Update loading popup should display loading image
 </li>
 </ul>
 </li>
