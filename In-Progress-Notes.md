@@ -97,6 +97,9 @@ Bug Fixes
 <li>
 Update loading popup should display loading image
 </li>
+<li>
+Fixed bug with log menu popup not staying open
+</li>
 </ul>
 </li>
 </ul>
