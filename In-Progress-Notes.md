@@ -90,6 +90,9 @@ Added button in log window to show list of archived / temp history versions of t
 <li>
 Added button for saving current logs to archive
 </li>
+<li>
+When saving logs (archive or temp) it now keeps backups of the files (up to a user defined limit)
+</li>
 </ul>
 </li>
 </ul>
