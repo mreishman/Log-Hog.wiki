@@ -95,6 +95,9 @@ When saving logs (archive or temp) it now keeps backups of the files (up to a us
 </li>
 </ul>
 </li>
+<li>
+More information shown about updates (file size download, approx install file size)
+</li>
 </ul>
 </li>
 <li>
