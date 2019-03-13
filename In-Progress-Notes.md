@@ -98,6 +98,9 @@ When saving logs (archive or temp) it now keeps backups of the files (up to a us
 <li>
 More information shown about updates (file size download, approx install file size)
 </li>
+<li>
+Changing themes only refreshes the page once, instead of using a redirect
+</li>
 </ul>
 </li>
 <li>
