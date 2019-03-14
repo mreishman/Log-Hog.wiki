@@ -112,6 +112,9 @@ Update loading popup should display loading image
 <li>
 Fixed bug with log menu popup not staying open
 </li>
+<li>
+Watchlist file entry dropdown menu positioning fixed on initial load
+</li>
 </ul>
 </li>
 </ul>
