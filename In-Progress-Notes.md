@@ -116,7 +116,7 @@ Fixed bug with log menu popup not staying open
 Watchlist file entry dropdown menu positioning fixed on initial load
 </li>
 <li>
-Adding a forward slash to folder names in watchlist now works correctly
+Adding a backwards slash to folder names in watchlist now works correctly (and also filters)
 </li>
 <li>
 Other various js fixes for file popup
