@@ -8,7 +8,7 @@ Current Develop: 7.2
 Finishing bug fixes
 
 Next Develop: 7.3
-Currently working on issues marked with 7.2 tag
+Currently working on issues marked with 7.3 tag
 
 Planning: 8.0
 Accepting new feature requests to milestone 8.0 tag
@@ -36,7 +36,7 @@ Currently scheduled for full release March 25th
 
 ## 7.2
 
-![Progress](http://progressed.io/bar/90?title=bug%20fixes)
+![Progress](http://progressed.io/bar/95?title=bug%20fixes)
 
 Currently scheduled for beta release late March. / early April.
 
