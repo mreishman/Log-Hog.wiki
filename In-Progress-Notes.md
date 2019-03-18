@@ -126,6 +126,28 @@ Other various js fixes for file popup
 </ul>
 
 
+## 7.3
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 # Template 
 
