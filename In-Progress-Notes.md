@@ -141,7 +141,7 @@ Features
 Bug Fixes
 <ul>
 <li>
-...
+Fixed bug in setup where addons would not download correctly
 </li>
 </ul>
 </li>
