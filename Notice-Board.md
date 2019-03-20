@@ -45,7 +45,7 @@ Currently scheduled for full release April 29th
 
 ## 7.3
 
-![Progress](http://progressed.io/bar/0?title=planning)
+![Progress](http://progressed.io/bar/10?title=in%20progress)
 
 Currently scheduled for beta release late April. / early May.
 
