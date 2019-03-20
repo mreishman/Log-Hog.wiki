@@ -144,7 +144,7 @@ Bug Fixes
 Fixed bug in setup where addons would not download correctly
 </li>
 <li>
-Fixed bug with loading image on about page
+Fixed bug with loading image on about page / whats new page
 </li>
 </ul>
 </li>
