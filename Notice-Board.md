@@ -1,13 +1,10 @@
-Current Master: 7.0
+Current Master: 7.1
 (current stable version)
 
-Current Beta: 7.1
-Beta 1
-
-Current Develop: 7.2
+Next Beta: 7.2
 Finishing bug fixes
 
-Next Develop: 7.3
+Current Develop: 7.3
 Currently working on issues marked with 7.3 tag
 
 Planning: 8.0
@@ -17,21 +14,9 @@ Accepting new feature requests to milestone 8.0 tag
 
 
 
-## 7.0
-
-![Progress](http://progressed.io/bar/100?title=Finished)
-
-
-
-
 ## 7.1
 
-![Progress](http://progressed.io/bar/99?title=Beta%20Released)
-
-[Pull Request](https://github.com/mreishman/Log-Hog/pull/671)
-
-Currently scheduled for full release March 25th
-
+![Progress](http://progressed.io/bar/100?title=Finished)
 
 
 ## 7.2
