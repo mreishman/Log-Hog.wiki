@@ -2,7 +2,18 @@ Below are notes for the current versions of Log-Hog that are in progress.
 
 
 
+### 7.1.1
 
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with log menu popup not staying open
+</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -43,9 +54,6 @@ Bug Fixes
 <ul>
 <li>
 Update loading popup should display loading image
-</li>
-<li>
-Fixed bug with log menu popup not staying open
 </li>
 <li>
 Watchlist file entry dropdown menu positioning fixed on initial load
