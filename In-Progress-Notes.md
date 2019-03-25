@@ -89,6 +89,9 @@ Fixed bug in setup where addons would not download correctly
 <li>
 Fixed bug with loading image on about page / whats new page
 </li>
+<li>
+Added easier option to enable or disable date text format for logs
+</li>
 </ul>
 </li>
 </ul>
