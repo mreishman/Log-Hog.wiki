@@ -14,6 +14,9 @@ Fixed bug with log menu popup not staying open
 <li>
 Hides groups if no logs are visible
 </li>
+<li>
+Fixed bug where sometimes log would return undefined after format changes
+</li>
 </ul>
 </li>
 </ul>
