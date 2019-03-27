@@ -11,6 +11,9 @@ Bug Fixes
 <li>
 Fixed bug with log menu popup not staying open
 </li>
+<li>
+Hides groups if no logs are visible
+</li>
 </ul>
 </li>
 </ul>
