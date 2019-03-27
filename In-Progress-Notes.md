@@ -92,6 +92,9 @@ Fixed bug with loading image on about page / whats new page
 <li>
 Added easier option to enable or disable date text format for logs
 </li>
+<li>
+Small style tweaks / changes
+</li>
 </ul>
 </li>
 </ul>
