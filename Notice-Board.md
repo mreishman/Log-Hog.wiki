@@ -21,14 +21,14 @@ Accepting new feature requests to milestone 8.0 tag
 
 ### 7.1.1
 
-![Progress](http://progressed.io/bar/50?title=Bug%20Fixes)
+![Progress](http://progressed.io/bar/90?title=Bug%20Fixes)
 
 Bugfixes for branch 7.1
 
 
 ## 7.2
 
-![Progress](http://progressed.io/bar/95?title=bug%20fixes)
+![Progress](http://progressed.io/bar/99?title=bug%20fixes)
 
 Currently scheduled for beta release late March. / early April.
 
@@ -37,7 +37,7 @@ Currently scheduled for full release April 29th
 
 ## 7.3
 
-![Progress](http://progressed.io/bar/10?title=in%20progress)
+![Progress](http://progressed.io/bar/33?title=in%20progress)
 
 Currently scheduled for beta release late April. / early May.
 
