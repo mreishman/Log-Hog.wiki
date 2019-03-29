@@ -17,6 +17,9 @@ Hides groups if no logs are visible
 <li>
 Fixed bug where sometimes log would return undefined after format changes
 </li>
+<li>
+Fixed bug that might have caused step 4 / step 5 of setup to error out
+</li>
 </ul>
 </li>
 </ul>
