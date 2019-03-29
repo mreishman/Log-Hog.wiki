@@ -20,6 +20,9 @@ Fixed bug where sometimes log would return undefined after format changes
 <li>
 Fixed bug that might have caused step 4 / step 5 of setup to error out
 </li>
+<li>
+Fixed incorrect redirect url from upgrade config / upgrade layout logic
+</li>
 </ul>
 </li>
 </ul>
