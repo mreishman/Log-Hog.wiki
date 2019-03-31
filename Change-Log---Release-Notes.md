@@ -1,4 +1,31 @@
 
+### 7.1.1
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed bug with log menu popup not staying open
+</li>
+<li>
+Hides groups if no logs are visible
+</li>
+<li>
+Fixed bug where sometimes log would return undefined after format changes
+</li>
+<li>
+Fixed bug that might have caused step 4 / step 5 of setup to error out
+</li>
+<li>
+Fixed incorrect redirect url from upgrade config / upgrade layout logic
+</li>
+</ul>
+</li>
+</ul>
+
+
+
 ## 7.1
 
 
