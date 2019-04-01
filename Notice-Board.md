@@ -1,4 +1,4 @@
-Current Master: 7.1
+Current Master: 7.1.1
 (current stable version)
 
 Next Beta: 7.2
@@ -14,16 +14,9 @@ Accepting new feature requests to milestone 8.0 tag
 
 
 
-## 7.1
+## 7.1.1
 
 ![Progress](http://progressed.io/bar/100?title=Finished)
-
-
-### 7.1.1
-
-![Progress](http://progressed.io/bar/100?title=Beta)
-
-Bugfixes for branch 7.1
 
 
 ## 7.2
