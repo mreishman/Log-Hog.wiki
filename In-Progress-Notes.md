@@ -1,5 +1,20 @@
 Below are the notes for the current versions of Log-Hog that are in progress. 
 
+### 7.1.2
+
+<ul>
+<li>
+Bug Fixes
+<ul>
+<li>
+Changed logic for checking if a local filter is applied
+</li>
+</ul>
+</li>
+</ul>
+
+
+
 
 ## 7.2
 
