@@ -12,6 +12,9 @@ Changed logic for checking if a local filter is applied
 <li>
 Linked files in log now filter correctly when searching in current log
 </li>
+<li>
+Fixed check for id in text filter when entire row is not highlighted
+</li>
 </ul>
 </li>
 </ul>
