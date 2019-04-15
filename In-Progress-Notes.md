@@ -9,6 +9,9 @@ Bug Fixes
 <li>
 Changed logic for checking if a local filter is applied
 </li>
+<li>
+Linked files in log now filter correctly when searching in current log
+</li>
 </ul>
 </li>
 </ul>
