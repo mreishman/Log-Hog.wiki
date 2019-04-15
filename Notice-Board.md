@@ -21,7 +21,7 @@ Accepting new feature requests to milestone 8.0 tag
 
 ## 7.1.2
 
-![Progress](http://progressed.io/bar/10?title=Bug%20Fixes)
+![Progress](http://progressed.io/bar/95?title=Bug%20Fixes)
 
 
 ## 7.2
