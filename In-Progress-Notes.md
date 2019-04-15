@@ -15,6 +15,9 @@ Linked files in log now filter correctly when searching in current log
 <li>
 Fixed check for id in text filter when entire row is not highlighted
 </li>
+<li>
+Filter invert does not hide logs when match is found
+</li>
 </ul>
 </li>
 </ul>
