@@ -1,29 +1,5 @@
 Below are the notes for the current versions of Log-Hog that are in progress. 
 
-### 7.1.2
-
-<ul>
-<li>
-Bug Fixes
-<ul>
-<li>
-Changed logic for checking if a local filter is applied
-</li>
-<li>
-Linked files in log now filter correctly when searching in current log
-</li>
-<li>
-Fixed check for id in text filter when entire row is not highlighted
-</li>
-<li>
-Filter invert does not hide logs when match is found
-</li>
-</ul>
-</li>
-</ul>
-
-
-
 
 ## 7.2
 
