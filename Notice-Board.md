@@ -1,4 +1,4 @@
-Current Master: 7.1.1
+Current Master: 7.1.2
 (current stable version)
 
 Next Beta: 7.2
@@ -14,21 +14,17 @@ Accepting new feature requests to milestone 8.0 tag
 
 
 
-## 7.1.1
+## 7.1.2
 
 ![Progress](http://progressed.io/bar/100?title=Finished)
 
-
-## 7.1.2
-
-![Progress](http://progressed.io/bar/95?title=Bug%20Fixes)
 
 
 ## 7.2
 
 ![Progress](http://progressed.io/bar/99?title=Bug%20Fixes)
 
-Currently scheduled for beta release late March. / early April.
+Currently scheduled for beta release soon ish
 
 Currently scheduled for full release April 29th
 
