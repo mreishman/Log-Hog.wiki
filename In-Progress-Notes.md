@@ -47,6 +47,9 @@ Adding a backwards slash to folder names in watchlist now works correctly (and a
 <li>
 Other various js fixes for file popup
 </li>
+<li>
+Fixed bug where clear all logs would not remove notifications
+</li>
 </ul>
 </li>
 </ul>
