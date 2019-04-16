@@ -79,6 +79,9 @@ Fixed bug with loading image on about page / whats new page
 Added easier option to enable or disable date text format for logs
 </li>
 <li>
+Fixed window position on update in progress screen
+</li>
+<li>
 Small style tweaks / changes
 </li>
 </ul>
