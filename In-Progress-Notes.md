@@ -82,6 +82,9 @@ Added easier option to enable or disable date text format for logs
 Fixed window position on update in progress screen
 </li>
 <li>
+Fixed bug in update logic when trying to revert changes
+</li>
+<li>
 Small style tweaks / changes
 </li>
 </ul>
