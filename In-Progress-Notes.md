@@ -62,7 +62,7 @@ Fixed bug where clear all logs would not remove notifications
 Features
 <ul>
 <li>
-...
+Faster render times for logs with new format enabled
 </li>
 </ul>
 </li>
