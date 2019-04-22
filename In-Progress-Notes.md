@@ -85,6 +85,9 @@ Fixed window position on update in progress screen
 Fixed bug in update logic when trying to revert changes
 </li>
 <li>
+Fixed bug on static update page with popup logic. Should work smoother.
+</li>
+<li>
 Small style tweaks / changes
 </li>
 </ul>
