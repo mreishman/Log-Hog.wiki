@@ -44,6 +44,35 @@ Small style tweaks / changes
 </ul>
 
 
+# 8.0
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+Visual Changes
+<ul>
+<li>
+Combined loading bars for files and logs into one
+</li>
+</ul>
+</li>
+<li>
+Added more info on error page
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
 
 # Template 
 
