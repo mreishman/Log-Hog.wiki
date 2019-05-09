@@ -70,7 +70,7 @@ Added more info on error page
 Bug Fixes
 <ul>
 <li>
-...
+Group select now uses either ctrl or command / meta key
 </li>
 </ul>
 </li>
