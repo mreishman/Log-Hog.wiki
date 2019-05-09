@@ -56,6 +56,9 @@ Visual Changes
 <li>
 Combined loading bars for files and logs into one
 </li>
+<li>
+Changed look of fullscreen notifications window to show more notifications 
+</li>
 </ul>
 </li>
 <li>
