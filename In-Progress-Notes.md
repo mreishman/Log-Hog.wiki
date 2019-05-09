@@ -64,6 +64,9 @@ Changed look of fullscreen notifications window to show more notifications
 <li>
 Added more info on error page
 </li>
+<li>
+Added option to select default initial page opened in full screen menu
+</li>
 </ul>
 </li>
 <li>
