@@ -59,6 +59,9 @@ Combined loading bars for files and logs into one
 <li>
 Changed look of fullscreen notifications window to show more notifications 
 </li>
+<li>
+Changed look of inline notifications popup to show more information
+</li>
 </ul>
 </li>
 <li>
