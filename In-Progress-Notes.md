@@ -42,6 +42,9 @@ Small style tweaks / changes
 <li>
 Fixed bug with remove all archive logs button not working
 </li>
+<li>
+Updated update notice logic to show difference of install size if less after update
+</li>
 </ul>
 </li>
 </ul>
