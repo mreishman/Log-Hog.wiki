@@ -87,6 +87,9 @@ Bug Fixes
 <li>
 Group select now uses either ctrl or command / meta key
 </li>
+<li>
+Log width now resizes properly on window resize.
+</li>
 </ul>
 </li>
 </ul>
