@@ -90,6 +90,9 @@ Group select now uses either ctrl or command / meta key
 <li>
 Log width now resizes properly on window resize.
 </li>
+<li>
+Bugfixes to settings watchlist
+</li>
 </ul>
 </li>
 </ul>
