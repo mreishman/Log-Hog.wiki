@@ -39,6 +39,9 @@ Fixed bug on static update page with popup logic. Should work smoother.
 <li>
 Small style tweaks / changes
 </li>
+<li>
+Fixed bug with remove all archive logs button not working
+</li>
 </ul>
 </li>
 </ul>
