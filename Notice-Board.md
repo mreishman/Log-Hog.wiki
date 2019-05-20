@@ -1,7 +1,7 @@
 Current Master: 7.2
 (current stable version)
 
-Next Beta: 7.3
+Current Beta: 7.3
 Finishing bug fixes
 
 Current Develop: 8.0
@@ -24,7 +24,7 @@ Accepting new feature requests to milestone 8.1 tag
 
 ![Progress](http://progressed.io/bar/99?title=Bug%20Fixes)
 
-Currently scheduled for beta release soon ish.
+Beta 1 is out.
 
 Currently scheduled for full release May 27th
 
