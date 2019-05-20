@@ -68,6 +68,9 @@ Changed look of fullscreen notifications window to show more notifications
 <li>
 Changed look of inline notifications popup to show more information
 </li>
+<li>
+Search is minimized into icon until click (better for smaller resolution screens)
+</li>
 </ul>
 </li>
 <li>
