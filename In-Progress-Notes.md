@@ -71,6 +71,9 @@ Changed look of inline notifications popup to show more information
 <li>
 Search is minimized into icon until click (better for smaller resolution screens)
 </li>
+<li>
+Changed look of upgrade script / update pages.
+</li>
 </ul>
 </li>
 <li>
