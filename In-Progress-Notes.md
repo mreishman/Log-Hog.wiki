@@ -99,6 +99,9 @@ Log width now resizes properly on window resize.
 <li>
 Bugfixes to settings watchlist
 </li>
+<li>
+Hides log line load counter when finished loading log lines
+</li>
 </ul>
 </li>
 </ul>
