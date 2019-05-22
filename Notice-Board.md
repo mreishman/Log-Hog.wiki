@@ -31,9 +31,9 @@ Currently scheduled for full release May 27th
 
 ## 8.0
 
-![Progress](http://progressed.io/bar/75?title=in%20progress)
+![Progress](http://progressed.io/bar/95?title=bug%20fixes)
 
-Currently scheduled for beta release late May. / early June.
+Currently scheduled for beta release early June.
 
 Currently scheduled for full release June 24th
 
