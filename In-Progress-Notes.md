@@ -74,6 +74,9 @@ Search is minimized into icon until click (better for smaller resolution screens
 <li>
 Changed look of upgrade script / update pages.
 </li>
+<li>
+Small visual changes to main menu
+</li>
 </ul>
 </li>
 <li>
