@@ -102,6 +102,9 @@ Bugfixes to settings watchlist
 <li>
 Hides log line load counter when finished loading log lines
 </li>
+<li>
+Fixed bug with log list sidebar menu staying open with main log menu position of left or right
+</li>
 </ul>
 </li>
 </ul>
