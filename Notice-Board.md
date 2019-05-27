@@ -1,10 +1,10 @@
 Current Master: 7.3
 (current stable version)
 
-Current Develop: 8.0
+Next Beta: 8.0
 Finishing bug fixes
 
-Next Develop: 8.1
+Current Develop: 8.1
 Currently working on issues marked with 8.1 tag
 
 Planning: 8.2
@@ -32,7 +32,7 @@ Currently scheduled for full release June 24th
 
 ## 8.1
 
-![Progress](http://progressed.io/bar/0?title=planning)
+![Progress](http://progressed.io/bar/01?title=in%20progress)
 
 Currently scheduled for beta release late June. / early July.
 
