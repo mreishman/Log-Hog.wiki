@@ -65,6 +65,29 @@ Fixed bug with log list sidebar menu staying open with main log menu position of
 </ul>
 
 
+## 8.1
+
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed issues with Firefox not using custom progress bar styles on update page
+</li>
+</ul>
+</li>
+</ul>
+
+
 # Template 
 
 
