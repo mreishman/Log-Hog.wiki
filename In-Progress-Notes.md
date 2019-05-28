@@ -73,7 +73,7 @@ Fixed bug with log list sidebar menu staying open with main log menu position of
 Features
 <ul>
 <li>
-...
+Settings pages moved to main menu
 </li>
 </ul>
 </li>
