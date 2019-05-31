@@ -32,7 +32,7 @@ Currently scheduled for full release June 24th
 
 ## 8.1
 
-![Progress](http://progressed.io/bar/01?title=in%20progress)
+![Progress](http://progressed.io/bar/10?title=in%20progress)
 
 Currently scheduled for beta release late June. / early July.
 
