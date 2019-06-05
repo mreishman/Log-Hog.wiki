@@ -1,7 +1,7 @@
 ### 7.3
 
 
-The 7.3 update was missing a file. Copy [updater.php](https://github.com/mreishman/Log-Hog/blob/7.3/update/updater.php) to update/updater.php if you can not update. 
+The 7.3 update was missing a file. Copy [updater/updater.php](https://github.com/mreishman/Log-Hog/blob/7.3/update/updater.php) to update/updater.php if you can not update.  (Should be fixed automatically when checking for update)
 
 
 ### 5.0.6? / 5.0 beta 1/2? (Fixed in 5.0.8 & 5.1 beta 3)
