@@ -75,6 +75,9 @@ Features
 <li>
 Settings pages moved to main menu
 </li>
+<li>
+Slightly quicker load times with css because of minification
+</li>
 </ul>
 </li>
 <li>
