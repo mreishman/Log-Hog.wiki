@@ -89,6 +89,9 @@ Fixed issues with Firefox not using custom progress bar styles on update page
 <li>
 Saving general theme options or folder group color options now correctly fades out success message popup
 </li>
+<li>
+Per window filter now hidden if filters disabled
+</li>
 </ul>
 </li>
 </ul>
