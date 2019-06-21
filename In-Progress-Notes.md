@@ -92,6 +92,9 @@ Saving general theme options or folder group color options now correctly fades o
 <li>
 Per window filter now hidden if filters disabled
 </li>
+<li>
+Log will properly resize when log menu on left or right
+</li>
 </ul>
 </li>
 </ul>
