@@ -43,6 +43,32 @@ Log will properly resize when log menu on left or right
 </ul>
 
 
+
+
+
+## 8.2
+
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
+
 # Template 
 
 
