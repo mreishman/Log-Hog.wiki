@@ -1,38 +1,27 @@
-Current Master: 7.3
+Current Master: 8.0
 (current stable version)
 
-Next Beta: 8.0
+Next Beta: 8.1
 Finishing bug fixes
 
-Current Develop: 8.1
-Currently working on issues marked with 8.1 tag
+Current Develop: 8.2
+Currently working on issues marked with 8.2 tag
 
-Planning: 8.2
-Accepting new feature requests to milestone 8.2 tag
-
-
+Planning: 8.3
+Accepting new feature requests to milestone 8.3 tag
 
 
-
-## 7.3
-
-![Progress](http://progressed.io/bar/100?title=Finished)
 
 
 
 ## 8.0
 
-![Progress](http://progressed.io/bar/99?title=bug%20fixes)
-
-Beta 1 Released
-
-Currently scheduled for full release June 24th
-
+![Progress](http://progressed.io/bar/100?title=Finished)
 
 
 ## 8.1
 
-![Progress](http://progressed.io/bar/90?title=in%20progress)
+![Progress](http://progressed.io/bar/99?title=Bug%20Fixes)
 
 Currently scheduled for beta release late June. / early July.
 
@@ -41,10 +30,19 @@ Currently scheduled for full release July 29th
 
 ## 8.2
 
-![Progress](http://progressed.io/bar/0?title=planning)
+![Progress](http://progressed.io/bar/05?title=in%20progress)
 
 Currently scheduled for beta release late July. / early Aug.
 
 Currently scheduled for full release Aug 26th
+
+
+## 8.3
+
+![Progress](http://progressed.io/bar/00?title=planning)
+
+Currently scheduled for beta release late Aug. / early Sept.
+
+Currently scheduled for full release Sept 23rd
 
 
