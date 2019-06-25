@@ -18,14 +18,14 @@ Features
 <li>
 Settings pages moved to main menu
 </li>
-<li>
-Slightly quicker load times with css because of minification
-</li>
 </ul>
 </li>
 <li>
 Bug Fixes
 <ul>
+<li>
+Slightly quicker load times with css because of minification
+</li>
 <li>
 Fixed issues with Firefox not using custom progress bar styles on update page
 </li>
@@ -62,7 +62,7 @@ Features
 Bug Fixes
 <ul>
 <li>
-...
+Reduced size of Log-Hog install by removing duplicate images and inverting them in css
 </li>
 </ul>
 </li>
