@@ -23,7 +23,7 @@ Accepting new feature requests to milestone 8.3 tag
 
 ![Progress](http://progressed.io/bar/99?title=Bug%20Fixes)
 
-Currently scheduled for beta release late June. / early July.
+Beta 1 released
 
 Currently scheduled for full release July 29th
 
