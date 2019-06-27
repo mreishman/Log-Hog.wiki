@@ -54,7 +54,7 @@ Log will properly resize when log menu on left or right
 Features
 <ul>
 <li>
-...
+Pause individual logs from log sidebar
 </li>
 </ul>
 </li>
