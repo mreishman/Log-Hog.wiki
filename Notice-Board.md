@@ -1,3 +1,5 @@
+X.0 / X.X versions are usually released on the last Monday of the month.
+
 Current Master: 8.0
 (current stable version)
 
@@ -43,6 +45,6 @@ Currently scheduled for full release Aug 26th
 
 Currently scheduled for beta release late Aug. / early Sept.
 
-Currently scheduled for full release Sept 23rd
+Currently scheduled for full release Sept 30th
 
 
