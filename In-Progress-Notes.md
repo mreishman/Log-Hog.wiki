@@ -57,7 +57,10 @@ Features
 Pause individual logs from log sidebar
 </li>
 <li>
-A button at the top of logs allow for loading more lines of the current log (increase line number by current slice size)
+Refresh individual logs from log sidebar
+</li>
+<li>
+Added a button at the top of logs allow for loading more lines of the current log (increase line number by current slice size)
 </li>
 </ul>
 </li>
