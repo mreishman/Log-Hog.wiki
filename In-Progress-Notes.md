@@ -62,6 +62,9 @@ Refresh individual logs from log sidebar
 <li>
 Added a button at the top of logs allow for loading more lines of the current log (increase line number by current slice size)
 </li>
+<li>
+Added sidebar buttons for preset groups (click to auto select a group of groups). Save current selection with save buttons below.
+</li>
 </ul>
 </li>
 <li>
