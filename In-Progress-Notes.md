@@ -76,6 +76,9 @@ Bug Fixes
 <li>
 Reduced size of Log-Hog install by removing duplicate images and inverting them in css
 </li>
+<li>
+Correct images should load on theme change without cache clear
+</li>
 </ul>
 </li>
 </ul>
