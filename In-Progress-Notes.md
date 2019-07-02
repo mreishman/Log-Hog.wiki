@@ -65,6 +65,9 @@ Added a button at the top of logs allow for loading more lines of the current lo
 <li>
 Added sidebar buttons for preset groups (click to auto select a group of groups). Save current selection with save buttons below.
 </li>
+<li>
+Added setting to always load last sessions logs / layout on initial load.
+</li>
 </ul>
 </li>
 <li>
