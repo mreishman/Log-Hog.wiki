@@ -10,7 +10,7 @@ Beta 1 released
 
 Currently scheduled for full release July 29th
 
-## Current Develop: 8.2
+## Develop: 8.2
 ![Progress](http://progressed.io/bar/75?title=in%20progress)
 
 Currently scheduled for beta release late July. / early Aug.
