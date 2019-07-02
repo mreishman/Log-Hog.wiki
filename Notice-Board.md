@@ -1,9 +1,9 @@
 ### X.0 / X.X versions are usually released on the last Monday of the month.
 
-## Current Master: 8.0
+## (Current) Master: 8.0
  ![Progress](http://progressed.io/bar/100?title=Finished)
 
-## Next Beta: 8.1
+## (Next) Beta: 8.1
 ![Progress](http://progressed.io/bar/99?title=Bug%20Fixes)
 
 Beta 1 released
