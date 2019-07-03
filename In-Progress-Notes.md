@@ -82,6 +82,9 @@ Reduced size of Log-Hog install by removing duplicate images and inverting them 
 <li>
 Correct images should load on theme change without cache clear
 </li>
+<li>
+Added button to close search on index when open
+</li>
 </ul>
 </li>
 </ul>
