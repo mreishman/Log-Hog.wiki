@@ -68,6 +68,9 @@ Added sidebar buttons for preset groups (click to auto select a group of groups)
 <li>
 Added setting to always load last sessions logs / layout on initial load.
 </li>
+<li>
+Added setting to invert the direction of logs (top to bottom or bottom to top).
+</li>
 </ul>
 </li>
 <li>
