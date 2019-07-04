@@ -72,7 +72,7 @@ Added setting to always load last sessions logs / layout on initial load.
 Added setting to invert the direction of logs (top to bottom or bottom to top).
 </li>
 <li>
-Added scroll to to button
+Added scroll to top button
 </li>
 </ul>
 </li>
