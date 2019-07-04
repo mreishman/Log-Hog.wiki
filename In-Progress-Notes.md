@@ -93,6 +93,31 @@ Added button to close search on index when open
 </ul>
 
 
+
+
+## 8.3 
+
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
+
 # Template 
 
 
