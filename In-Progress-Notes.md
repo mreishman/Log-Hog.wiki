@@ -106,7 +106,13 @@ New error type added to update check download action
 Features
 <ul>
 <li>
-...
+Added setting to disable same page settings
+</li>
+<li>
+Added open in new tab to right click menu for all settings pages 
+</li>
+<li>
+Removed more images that were not needed, freeing up some space
 </li>
 </ul>
 </li>
