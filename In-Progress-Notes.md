@@ -88,6 +88,9 @@ Correct images should load on theme change without cache clear
 <li>
 Added button to close search on index when open
 </li>
+<li>
+New error type added to update check download action
+</li>
 </ul>
 </li>
 </ul>
