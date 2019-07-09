@@ -120,7 +120,7 @@ Removed more images that were not needed, freeing up some space
 Bug Fixes
 <ul>
 <li>
-...
+Dev tools static page title highlight is now correct
 </li>
 </ul>
 </li>
