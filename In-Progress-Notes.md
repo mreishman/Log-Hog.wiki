@@ -114,6 +114,9 @@ Added open in new tab to right click menu for all settings pages
 <li>
 Removed more images that were not needed, freeing up some space
 </li>
+<li>
+Added option for different styles of log count in log tabs
+</li>
 </ul>
 </li>
 <li>
