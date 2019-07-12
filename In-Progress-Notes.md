@@ -122,6 +122,9 @@ Bug Fixes
 <li>
 Dev tools static page title highlight is now correct
 </li>
+<li>
+Added php version to status page
+</li>
 </ul>
 </li>
 </ul>
