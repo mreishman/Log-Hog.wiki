@@ -92,6 +92,9 @@ Dev tools static page title highlight is now correct
 <li>
 Added php version to status page
 </li>
+<li>
+Fixed bug with int value on update check and file size download
+</li>
 </ul>
 </li>
 </ul>
