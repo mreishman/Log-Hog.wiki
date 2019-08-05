@@ -4,7 +4,7 @@
 
 Currently Released Version
 
-## Alpha: 8.2 (95% - Bug Fixes)
+## Alpha: 8.2 (99% - Bug Fixes)
 
 Currently scheduled for beta release late July. / early Aug.
 
