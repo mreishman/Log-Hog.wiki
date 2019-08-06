@@ -81,6 +81,9 @@ Removed more images that were not needed, freeing up some space
 <li>
 Added option for different styles of log count in log tabs
 </li>
+<li>
+Added form keys validation to almost all ajax requests
+</li>
 </ul>
 </li>
 <li>
