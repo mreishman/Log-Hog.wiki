@@ -10,7 +10,7 @@ Currently scheduled for beta release late July. / early Aug.
 
 Currently scheduled for full release Aug 26th
 
-## Develop: 8.3 (55% - In Development)
+## Develop: 8.3 (65% - In Development)
 
 Currently scheduled for beta release late Aug. / early Sept.
 
