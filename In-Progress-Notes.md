@@ -98,6 +98,9 @@ Added php version to status page
 <li>
 Fixed bug with int value on update check and file size download
 </li>
+<li>
+Fixed bug with notification text color in some themes
+</li>
 </ul>
 </li>
 </ul>
