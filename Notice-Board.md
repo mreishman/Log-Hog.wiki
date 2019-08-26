@@ -1,14 +1,8 @@
 ### X.0 / X.X versions are usually released on the last Monday of the month.
 
-## Master: 8.1 (100%)
+## Master: 8.2
 
 Currently Released Version
-
-## Alpha: 8.2 (99% - Bug Fixes)
-
-Currently scheduled for beta release late July. / early Aug.
-
-Currently scheduled for full release Aug 26th
 
 ## Develop: 8.3 (85% - In Development)
 
