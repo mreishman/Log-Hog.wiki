@@ -53,6 +53,9 @@ Fixed bug with int value on update check and file size download
 <li>
 Fixed bug with notification text color in some themes
 </li>
+<li>
+Fixed js bug with devtools and saving on index page menu
+</li>
 </ul>
 </li>
 </ul>
