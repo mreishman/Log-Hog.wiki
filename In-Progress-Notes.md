@@ -56,6 +56,9 @@ Fixed bug with notification text color in some themes
 <li>
 Fixed js bug with devtools and saving on index page menu
 </li>
+<li>
+Fixed updater bug where reload of page during update would restart update instead of starting where left off
+</li>
 </ul>
 </li>
 </ul>
