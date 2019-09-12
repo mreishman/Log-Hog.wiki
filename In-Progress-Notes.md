@@ -59,6 +59,9 @@ Fixed js bug with devtools and saving on index page menu
 <li>
 Fixed updater bug where reload of page during update would restart update instead of starting where left off
 </li>
+<li>
+Fixed form issue with staticUpdate.php
+</li>
 </ul>
 </li>
 </ul>
