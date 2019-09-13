@@ -4,15 +4,15 @@
 
 Currently Released Version
 
-## Beta: 8.3 (95% - Bug Fixes)
+## Beta: 8.3 (99% - Bug Fixes)
 
-Currently scheduled for beta release early Sept.
+Currently scheduled for beta release mid Sept.
 
 Currently scheduled for full release Sept 30th
 
 ## Develop: 9.0 (0% - In Development)
 
-Currently scheduled for beta release late Sept. / early Oct.
+Currently scheduled for beta release early Oct.
 
 Currently scheduled for full release Oct 28th
 
