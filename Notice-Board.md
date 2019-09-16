@@ -6,7 +6,7 @@ Currently Released Version
 
 ## Beta: 8.3 (99% - Bug Fixes)
 
-Currently scheduled for beta release mid Sept.
+Beta 1 Released
 
 Currently scheduled for full release Sept 30th
 
