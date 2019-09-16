@@ -10,13 +10,13 @@ Beta 1 Released
 
 Currently scheduled for full release Sept 30th
 
-## Develop: 9.0 (0% - In Development)
+## Develop: 8.4 (0% - In Development)
 
 Currently scheduled for beta release early Oct.
 
 Currently scheduled for full release Oct 28th
 
-## Planning: 9.1 (0% - Planning)
+## Planning: 9.0 (0% - Planning)
 
 Currently scheduled for beta release late Oct. / early Nov.
 
