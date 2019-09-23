@@ -83,7 +83,7 @@ Added new settings tab for global settings
 Bug Fixes
 <ul>
 <li>
-...
+Fixed advanced actions not working on index
 </li>
 </ul>
 </li>
