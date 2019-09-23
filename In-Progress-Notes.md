@@ -85,6 +85,9 @@ Bug Fixes
 <li>
 Fixed advanced actions not working on index
 </li>
+<li>
+Fixed zindex of notification badge
+</li>
 </ul>
 </li>
 </ul>
