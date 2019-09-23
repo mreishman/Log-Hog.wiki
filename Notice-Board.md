@@ -10,7 +10,7 @@ Beta 1 Released
 
 Currently scheduled for full release Sept 30th
 
-## Develop: 8.4 (0% - In Development)
+## Develop: 8.4 (33% - In Development)
 
 Currently scheduled for beta release early Oct.
 
