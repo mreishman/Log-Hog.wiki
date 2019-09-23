@@ -75,7 +75,7 @@ Fixed form issue with staticUpdate.php
 Features
 <ul>
 <li>
-...
+Added new settings tab for global settings
 </li>
 </ul>
 </li>
