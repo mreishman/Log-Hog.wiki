@@ -88,6 +88,9 @@ Fixed advanced actions not working on index
 <li>
 Fixed zindex of notification badge
 </li>
+<li>
+Fixed broken images in some popups
+</li>
 </ul>
 </li>
 </ul>
