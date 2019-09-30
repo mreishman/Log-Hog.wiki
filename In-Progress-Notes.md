@@ -27,6 +27,12 @@ Fixed zindex of notification badge
 <li>
 Fixed broken images in some popups
 </li>
+<li>
+Fixed dev tools menu showing up when not enabled
+</li>
+<li>
+Fixed dev tools not updating with ajax settings on change
+</li>
 </ul>
 </li>
 </ul>
