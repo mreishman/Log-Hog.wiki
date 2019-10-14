@@ -4,14 +4,10 @@
 
 Currently Released Version
 
-## Develop: 8.4 (40% - In Development)
+## Develop: 8.3.1 (40% - In Development)
 
 Currently scheduled for beta release early Oct.
 
 Currently scheduled for full release Oct 28th
 
 ## Planning: 9.0 (0% - Planning)
-
-Currently scheduled for beta release late Oct. / early Nov.
-
-Currently scheduled for full release Nov 25th
