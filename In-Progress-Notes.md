@@ -33,6 +33,12 @@ Fixed dev tools menu showing up when not enabled
 <li>
 Fixed dev tools not updating with ajax settings on change
 </li>
+<li>
+Fixed setup bug with formKey
+</li>
+<li>
+Fixed check for update bug with incorrect error redirect
+</li>
 </ul>
 </li>
 </ul>
