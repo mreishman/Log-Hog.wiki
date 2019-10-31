@@ -17,7 +17,10 @@ Cleaned up settings menu, removed dev tab
 Bug Fixes
 <ul>
 <li>
-...
+Fixed bug with config static not saving on index page
+</li>
+<li>
+Fixed bug with global config settings not showing up on legacy settings page
 </li>
 </ul>
 </li>
