@@ -22,6 +22,9 @@ Fixed bug with config static not saving on index page
 <li>
 Fixed bug with global config settings not showing up on legacy settings page
 </li>
+<li>
+Added check for folder before getting list of tmp logs (archive / tmp history)
+</li>
 </ul>
 </li>
 </ul>
