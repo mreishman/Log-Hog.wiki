@@ -25,6 +25,9 @@ Fixed bug with global config settings not showing up on legacy settings page
 <li>
 Added check for folder before getting list of tmp logs (archive and tmp history)
 </li>
+<li>
+Theme change logic error url now redirects properly
+</li>
 </ul>
 </li>
 </ul>
