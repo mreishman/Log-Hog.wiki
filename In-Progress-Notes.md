@@ -28,6 +28,9 @@ Added check for folder before getting list of tmp logs (archive and tmp history)
 <li>
 Theme change logic error url now redirects properly
 </li>
+<li>
+Global config var save check is now correct
+</li>
 </ul>
 </li>
 </ul>
