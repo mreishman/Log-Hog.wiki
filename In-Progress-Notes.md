@@ -31,6 +31,12 @@ Theme change logic error url now redirects properly
 <li>
 Global config var save check is now correct
 </li>
+<li>
+Cleaned up local folder, moved all profiles into profiles folder
+</li>
+<li>
+Fixed bug with theme change logic
+</li>
 </ul>
 </li>
 </ul>
