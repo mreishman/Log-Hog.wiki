@@ -37,6 +37,9 @@ Cleaned up local folder, moved all profiles into profiles folder
 <li>
 Fixed bug with theme change logic
 </li>
+<li>
+Fixed bug with custom theme save logic
+</li>
 </ul>
 </li>
 </ul>
