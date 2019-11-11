@@ -6,6 +6,14 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 
 <ul>
 <li>
+Notice
+<ul>
+<li>
+If you have any custom themes in local/default/Themes, you will need to manually move those to local/Themes after the install
+</li>
+</ul>
+</li>
+<li>
 Features
 <ul>
 <li>
