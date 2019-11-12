@@ -54,6 +54,35 @@ Fixed bug with custom theme save logic
 
 
 
+# 9.0
+
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+Profiles!
+<ul>
+<li>
+Index is now a login screen to select profiles
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+</ul>
+
+
+
 # Template 
 
 
