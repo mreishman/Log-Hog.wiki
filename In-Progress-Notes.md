@@ -48,6 +48,9 @@ Fixed bug with theme change logic
 <li>
 Fixed bug with custom theme save logic
 </li>
+<li>
+Fixed bug with update check not working correctly
+</li>
 </ul>
 </li>
 </ul>
