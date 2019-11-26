@@ -78,7 +78,7 @@ Index is now a login screen to select profiles
 Bug Fixes
 <ul>
 <li>
-...
+Fixed typo with dev save popup
 </li>
 </ul>
 </li>
