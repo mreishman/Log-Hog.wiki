@@ -1,3 +1,29 @@
+### 8.3.3
+
+
+<ul>
+<li>Bug Fixes
+<ul>
+<li>
+Custom Setup works again
+</li>
+<li>
+Fixed bug with archive list when empty
+</li>
+<li>
+Fixed bug with restore config version popup
+</li>
+<li>
+Fixed bug with edit files page
+</li>
+<li>
+Fixed some compatibility issues with newer versions of php
+</li>
+</ul>
+</li>
+</ul>
+
+
 ### 8.3.2
 
 
