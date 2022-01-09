@@ -1,5 +1,27 @@
 Below are the notes for the current versions of Log-Hog that are in progress. 
 
+### 8.3.4
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+Removed sentry js error reporting
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed typo with dev save popup
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 
 # 9.0
@@ -23,7 +45,7 @@ Index is now a login screen to select profiles
 Bug Fixes
 <ul>
 <li>
-Fixed typo with dev save popup
+...
 </li>
 </ul>
 </li>
