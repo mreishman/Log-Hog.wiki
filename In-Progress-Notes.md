@@ -17,6 +17,9 @@ Bug Fixes
 <li>
 Fixed typo with dev save popup
 </li>
+<li>
+Disabled dev branch visiblity in global config
+</li>
 </ul>
 </li>
 </ul>
