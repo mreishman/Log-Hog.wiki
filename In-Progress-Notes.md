@@ -20,6 +20,9 @@ Fixed typo with dev save popup
 <li>
 Disabled dev branch visiblity in global config
 </li>
+<li>
+Fixed bug with changelog possibly showing newer versions of Log-Hog in the change log page after checking for updates
+</li>
 </ul>
 </li>
 </ul>
