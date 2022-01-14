@@ -12,6 +12,9 @@ Removed sentry js error reporting
 <li>
 Small changes to main menu to reduce confusion
 </li>
+<li>
+Added report.NOTICE to list of reports (plans to make this list user editable in future)
+</li>
 </ul>
 </li>
 <li>
