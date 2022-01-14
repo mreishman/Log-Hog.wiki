@@ -32,6 +32,9 @@ Disabled dev branch visiblity in global config
 <li>
 Fixed bug with changelog possibly showing newer versions of Log-Hog in the change log page after checking for updates
 </li>
+<li>
+Added ziparchive check for download of addons (will probably be removing addon support in a future update)
+</li>
 </ul>
 </li>
 </ul>
