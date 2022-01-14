@@ -9,6 +9,9 @@ Features
 <li>
 Removed sentry js error reporting
 </li>
+<li>
+Small changes to main menu to reduce confusion
+</li>
 </ul>
 </li>
 <li>
