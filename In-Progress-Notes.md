@@ -18,6 +18,9 @@ Small changes to main menu to reduce confusion
 Bug Fixes
 <ul>
 <li>
+Fixed style issues with multiline report formatting
+</li>
+<li>
 Fixed typo with dev save popup
 </li>
 <li>
