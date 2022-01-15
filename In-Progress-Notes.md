@@ -24,7 +24,7 @@ Bug Fixes
 Fixed style issues with multiline report formatting
 </li>
 <li>
-Clicking on a log title in oneLog when multiLog is not currently active now opens a window as expected
+Clicking on a log title in oneLog when multiLog is not currently active now opens and closes as expected
 </li>
 <li>
 Fixed typo with dev save popup
