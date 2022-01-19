@@ -27,6 +27,9 @@ Fixed style issues with multiline report formatting
 Clicking on a log title in oneLog when multiLog is not currently active now opens and closes as expected
 </li>
 <li>
+Removed uneeded padding on files before line number
+</li>
+<li>
 Fixed typo with dev save popup
 </li>
 <li>
