@@ -41,6 +41,9 @@ Fixed bug with changelog possibly showing newer versions of Log-Hog in the chang
 <li>
 Added ziparchive check for download of addons (will probably be removing addon support in a future update)
 </li>
+<li>
+Fixed style bug when saving specific settings could cause the incorrect hover style of the themes menu icon
+</li>
 </ul>
 </li>
 </ul>
