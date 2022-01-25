@@ -30,6 +30,9 @@ Clicking on a log title in oneLog when multiLog is not currently active now open
 Removed uneeded padding on files before line number
 </li>
 <li>
+Added missing rightclick menu to global config settings tab
+</li>
+<li>
 Fixed typo with dev save popup
 </li>
 <li>
