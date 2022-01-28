@@ -10,7 +10,7 @@ Features
 Removed sentry js error reporting
 </li>
 <li>
-Small changes to main menu to reduce confusion
+Small changes to main menu and loading screen
 </li>
 <li>
 Added report.NOTICE to list of reports (plans to make this list user editable in future)
