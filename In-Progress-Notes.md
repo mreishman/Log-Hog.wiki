@@ -8,7 +8,7 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
-...
+More settings changes to make for easier readability
 </li>
 </ul>
 </li>
