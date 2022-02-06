@@ -16,6 +16,9 @@ More settings changes to make for easier readability
 Bug Fixes
 <ul>
 <li>
+Clearning all notifications also clears notifications out of inline notification queue
+</li>
+<li>
 Padding issue on quick settings panel
 </li>
 <li>
