@@ -18,6 +18,9 @@ Bug Fixes
 <li>
 Padding issue on quick settings panel
 </li>
+<li>
+Fixed bug with saving some settings causing error when no error occured
+</li>
 </ul>
 </li>
 </ul>
