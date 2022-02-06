@@ -19,7 +19,10 @@ Bug Fixes
 Padding issue on quick settings panel
 </li>
 <li>
-Fixed bug with saving some settings causing error when no error occured
+Fixed bug with saving some settings throwing an error when no error occurred
+</li>
+<li>
+Changing setting for show group dropdown in header now updates properly without a refresh
 </li>
 </ul>
 </li>
