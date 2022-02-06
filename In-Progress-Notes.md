@@ -24,6 +24,9 @@ Fixed bug with saving some settings throwing an error when no error occurred
 <li>
 Changing setting for show group dropdown in header now updates properly without a refresh
 </li>
+<li>
+Fixed possible bug with session trying to start twice
+</li>
 </ul>
 </li>
 </ul>
