@@ -33,6 +33,9 @@ Changing setting for show group dropdown in header now updates properly without 
 <li>
 Fixed possible bug with session trying to start twice
 </li>
+<li>
+Error page now loads config file correctly
+</li>
 </ul>
 </li>
 </ul>
