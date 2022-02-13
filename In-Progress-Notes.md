@@ -10,6 +10,9 @@ Features
 <li>
 More settings changes to make for easier readability
 </li>
+<li>
+Added Update to modue list so it can be disabled or enabled
+</li>
 </ul>
 </li>
 <li>
