@@ -13,6 +13,9 @@ More settings changes to make for easier readability
 <li>
 Added Update to modue list so it can be disabled or enabled
 </li>
+<li>
+If log load type is poll, loading now shows as percentage (with option to keep line count as setting)
+</li>
 </ul>
 </li>
 <li>
