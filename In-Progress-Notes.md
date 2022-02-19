@@ -42,6 +42,9 @@ Error page now loads config file correctly
 <li>
 Restore page load correctly
 </li>
+<li>
+Fixed scroll and resize behaviour of form text banner
+</li>
 </ul>
 </li>
 </ul>
