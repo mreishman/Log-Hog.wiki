@@ -39,6 +39,9 @@ Fixed possible bug with session trying to start twice
 <li>
 Error page now loads config file correctly
 </li>
+<li>
+Restore page load correctly
+</li>
 </ul>
 </li>
 </ul>
