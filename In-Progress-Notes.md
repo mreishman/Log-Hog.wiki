@@ -8,7 +8,7 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
-More settings changes to make for easier readability
+More settings changes to make for easier readability and small settings added
 </li>
 <li>
 Added Update to modue list so it can be disabled or enabled
@@ -47,6 +47,9 @@ Fixed scroll and resize behaviour of form text banner
 </li>
 <li>
 Updater now creates folders when needed without using upgrade scripts
+</li>
+<li>
+Removed unneeded files from loading if settings is set to be external
 </li>
 </ul>
 </li>
