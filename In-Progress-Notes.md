@@ -45,6 +45,9 @@ Restore page load correctly
 <li>
 Fixed scroll and resize behaviour of form text banner
 </li>
+<li>
+Updater now creates folders when needed without using upgrade scripts
+</li>
 </ul>
 </li>
 </ul>
