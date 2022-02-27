@@ -16,3 +16,11 @@ apt-get install -y \
         zip \
   && docker-php-ext-install zip
 ```
+
+
+
+
+```
+du -sb Log-Hog-Update/
+du -sb Download/Log-Hog-8.3.3/
+```
