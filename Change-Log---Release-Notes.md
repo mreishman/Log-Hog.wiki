@@ -22,6 +22,9 @@ Bug Fixes
 Clearning all notifications also clears notifications out of inline notification queue
 </li>
 <li>
+Auto check for update request not updating after initial ajax request
+</li>
+<li>
 Padding issue on quick settings panel
 </li>
 <li>
