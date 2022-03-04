@@ -19,6 +19,12 @@ apt-get install -y \
 
 
 
+```
+echo "\n test" >> ../logs/test.log
+```
+
+
+
 
 ```
 du -sb Log-Hog-Update/
