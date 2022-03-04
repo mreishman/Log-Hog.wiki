@@ -21,6 +21,9 @@ Removed preview link from update notificaion
 Fixed style issues on notification fullscreen page
 </li>
 <li>
+Full screen notification page resize correctly closes notification preview
+</li>
+<li>
 About headers on external page now scroll like on index
 </li>
 </ul>
