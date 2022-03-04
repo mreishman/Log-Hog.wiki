@@ -24,6 +24,9 @@ Fixed style issues on notification fullscreen page
 Full screen notification page resize correctly closes notification preview
 </li>
 <li>
+New notifications will not close out of the notification preview window if open
+</li>
+<li>
 About headers on external page now scroll like on index
 </li>
 </ul>
