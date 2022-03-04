@@ -7,7 +7,7 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
-...
+Changes to changelog display
 </li>
 </ul>
 </li>
@@ -16,6 +16,12 @@ Bug Fixes
 <ul>
 <li>
 Removed preview link from update notificaion
+</li>
+<li>
+Fixed style issues on notification fullscreen page
+</li>
+<li>
+About headers on external page now scroll like on index
 </li>
 </ul>
 </li>
