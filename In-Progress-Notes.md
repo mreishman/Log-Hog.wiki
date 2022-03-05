@@ -15,6 +15,9 @@ Changes to changelog display
 Bug Fixes
 <ul>
 <li>
+Notifications
+<ul>
+<li>
 Removed preview link from update notificaion
 </li>
 <li>
@@ -26,9 +29,14 @@ Full screen notification page resize correctly closes notification preview
 <li>
 New notifications will not close out of the notification preview window if open
 </li>
+</ul>
+</li>
 <li>
 About headers on external page now scroll like on index
 </li>
+<li>
+Multi-Log
+<ul>
 <li>
 Firefox scrollbar width is now better for log sidebar menu
 </li>
@@ -40,6 +48,8 @@ Fixed issue with log sidebar display on load when using multi-log on firefox
 </li>
 <li>
 Fixed issue with resizing window and the position of the log sidebar menu
+</li>
+</ul>
 </li>
 </ul>
 </li>
