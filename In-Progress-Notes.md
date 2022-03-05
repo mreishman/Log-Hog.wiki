@@ -32,6 +32,15 @@ About headers on external page now scroll like on index
 <li>
 Firefox scrollbar width is now better for log sidebar menu
 </li>
+<li>
+Fixed issue with log sidebar menu when set to display at bottom
+</li>
+<li>
+Fixed issue with log sidebar display on load when using multi-log on firefox
+</li>
+<li>
+Fixed issue with resizing window and the position of the log sidebar menu
+</li>
 </ul>
 </li>
 </ul>
