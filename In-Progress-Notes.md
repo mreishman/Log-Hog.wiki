@@ -49,7 +49,13 @@ Fixed issue with log sidebar display on load when using multi-log on firefox
 <li>
 Fixed issue with resizing window and the position of the log sidebar menu
 </li>
+<li>
+Fixed firefox bug where it would ignore user setting for loading last window layout on reload
+</li>
 </ul>
+</li>
+<li>
+Fixed firefox bug with refreshing settings pages keeping previous values
 </li>
 </ul>
 </li>
