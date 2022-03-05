@@ -29,6 +29,9 @@ New notifications will not close out of the notification preview window if open
 <li>
 About headers on external page now scroll like on index
 </li>
+<li>
+Firefox scrollbar width is now better for log sidebar menu
+</li>
 </ul>
 </li>
 </ul>
