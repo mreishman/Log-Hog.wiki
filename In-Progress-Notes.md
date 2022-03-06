@@ -57,6 +57,9 @@ About headers on external page now scroll like on index
 <li>
 Fixed firefox bug with refreshing settings pages keeping previous values
 </li>
+<li>
+Fixed bug where lazy load images could try to load more than once
+</li>
 </ul>
 </li>
 </ul>
