@@ -60,6 +60,9 @@ Fixed firefox bug with refreshing settings pages keeping previous values
 <li>
 Fixed bug where lazy load images could try to load more than once
 </li>
+<li>
+Fixed bug where iframes src would change unnecessarily
+</li>
 </ul>
 </li>
 </ul>
