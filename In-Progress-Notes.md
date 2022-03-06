@@ -32,9 +32,6 @@ New notifications will not close out of the notification preview window if open
 </ul>
 </li>
 <li>
-About headers on external page now scroll like on index
-</li>
-<li>
 Multi-Log
 <ul>
 <li>
@@ -53,6 +50,9 @@ Fixed issue with resizing window and the position of the log sidebar menu
 Fixed firefox bug where it would ignore user setting for loading last window layout on reload
 </li>
 </ul>
+</li>
+<li>
+About headers on external page now scroll like on index
 </li>
 <li>
 Fixed firefox bug with refreshing settings pages keeping previous values
