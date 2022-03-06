@@ -66,6 +66,12 @@ Fixed bug where iframes src would change unnecessarily
 <li>
 Fixed a bug where it was possible to add a watchlist item of type folder when in the add file popup
 </li>
+<li>
+Added a better popup error message when clearing / deleting a log fails because of permissions
+</li>
+<li>
+Individual file delete action should now work as expected
+</li>
 </ul>
 </li>
 </ul>
