@@ -63,6 +63,9 @@ Fixed bug where lazy load images could try to load more than once
 <li>
 Fixed bug where iframes src would change unnecessarily
 </li>
+<li>
+Fixed a bug where it was possible to add a watchlist item of type folder when in the add file popup
+</li>
 </ul>
 </li>
 </ul>
