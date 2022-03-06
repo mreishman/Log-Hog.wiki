@@ -51,6 +51,9 @@ Updater now creates folders when needed without using upgrade scripts
 <li>
 Removed unneeded files from loading if settings is set to be external
 </li>
+<li>
+Added a better popup error message when clearing / deleting a log fails because of permissions
+</li>
 </ul>
 </li>
 </ul>
