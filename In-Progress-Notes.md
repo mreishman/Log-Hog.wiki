@@ -38,6 +38,9 @@ New notifications will not close out of the notification preview window if open
 Multi-Log
 <ul>
 <li>
+Fixed loading issue when multi-log is disabled
+</li>
+<li>
 Firefox scrollbar width is now better for log sidebar menu
 </li>
 <li>
