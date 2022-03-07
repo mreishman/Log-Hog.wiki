@@ -72,6 +72,9 @@ Added a better popup error message when clearing / deleting a log fails because 
 <li>
 Individual file delete action should now work as expected
 </li>
+<li>
+Fixed bug where update page in full screen menu could still be accessed when updater is disabled by setting full screen menu default page to be the update page 
+</li>
 </ul>
 </li>
 </ul>
