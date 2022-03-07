@@ -9,6 +9,9 @@ Features
 <li>
 Changes to changelog display
 </li>
+<li>
+More minor changes to settings
+</li>
 </ul>
 </li>
 <li>
