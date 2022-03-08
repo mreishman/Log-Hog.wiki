@@ -58,10 +58,24 @@ Fixed firefox bug where it would ignore user setting for loading last window lay
 </ul>
 </li>
 <li>
-About headers on external page now scroll like on index
-</li>
+Settings
+<ul>
 <li>
 Fixed firefox bug with refreshing settings pages keeping previous values
+</li>
+<li>
+Fixed bug where update page in full-screen menu could still be accessed when updater is disabled by setting full-screen menu default page to be the update page 
+</li>
+<li>
+Fixed a bug where settings tabs were still visible when the parent module was disabled
+</li>
+<li>
+Switcing between settings tabs in the full screen menu, the changes not saved poup functions correctly when clicking the yes option
+</li>
+</ul>
+</li>
+<li>
+About headers on external page now scroll like on index
 </li>
 <li>
 Fixed bug where lazy load images could try to load more than once
@@ -77,12 +91,6 @@ Added a better popup error message when clearing / deleting a log fails because 
 </li>
 <li>
 Individual file delete action should now work as expected
-</li>
-<li>
-Fixed bug where update page in full screen menu could still be accessed when updater is disabled by setting full screen menu default page to be the update page 
-</li>
-<li>
-Fixed a bug where settings tabs were still visible when parent module was disabled
 </li>
 </ul>
 </li>
