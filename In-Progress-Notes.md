@@ -81,6 +81,9 @@ Individual file delete action should now work as expected
 <li>
 Fixed bug where update page in full screen menu could still be accessed when updater is disabled by setting full screen menu default page to be the update page 
 </li>
+<li>
+Fixed a bug where settings tabs were still visible when parent module was disabled
+</li>
 </ul>
 </li>
 </ul>
