@@ -70,7 +70,10 @@ Fixed bug where update page in full-screen menu could still be accessed when upd
 Fixed a bug where settings tabs were still visible when the parent module was disabled
 </li>
 <li>
-Switcing between settings tabs in the full screen menu, the changes not saved poup functions correctly when clicking the yes option
+Switching between settings tabs in the full-screen menu, the changes not saved popup functions correctly when clicking the yes option
+</li>
+<li>
+Switching between settings tabs on the external settings page now works and shows popup when there are changes
 </li>
 </ul>
 </li>
