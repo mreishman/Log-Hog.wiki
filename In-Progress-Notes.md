@@ -95,6 +95,9 @@ Added a better popup error message when clearing / deleting a log fails because 
 <li>
 Individual file delete action should now work as expected
 </li>
+<li>
+Title flash ignores initial loading of logs and only starts after Log-Hog is fully loaded
+</li>
 </ul>
 </li>
 </ul>
