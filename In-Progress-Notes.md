@@ -7,7 +7,13 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
-...
+Archive
+<ul>
+<li>
+Save format of backup logs is now json
+</li>
+</li>
+</ul>
 </li>
 </ul>
 </li>
