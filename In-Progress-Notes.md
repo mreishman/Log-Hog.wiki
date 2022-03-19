@@ -7,12 +7,10 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
-Archive
-<ul>
-<li>
 Save format of backup logs is now json
 </li>
-</ul>
+<li>
+Added setting for notification count in browser window title
 </li>
 </ul>
 </li>
@@ -38,6 +36,9 @@ Fixed possible bug that happened when removing notifications for archived logs
 </li>
 <li>
 Fixed theme preview windows not loading correctly
+</li>
+<li>
+Moved title flash to notifications section. Will flash title when notification is present fixing issue with previous logic
 </li>
 </ul>
 </li>
