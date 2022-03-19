@@ -12,7 +12,6 @@ Archive
 <li>
 Save format of backup logs is now json
 </li>
-</li>
 </ul>
 </li>
 </ul>
