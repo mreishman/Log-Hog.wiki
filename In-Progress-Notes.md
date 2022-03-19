@@ -40,6 +40,9 @@ Fixed theme preview windows not loading correctly
 <li>
 Moved title flash to notifications section. Will flash title when notification is present fixing issue with previous logic
 </li>
+<li>
+removed unused setting for max preview height
+</li>
 </ul>
 </li>
 </ul>
