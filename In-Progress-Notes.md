@@ -28,6 +28,9 @@ Fixed a bug caused by trying to open some archived logs
 <li>
 Save log action now will create a dir if not already created
 </li>
+<li>
+Fixed possible bug that happened when removing notifications for archived logs
+</li>
 </ul>
 </li>
 <li>
