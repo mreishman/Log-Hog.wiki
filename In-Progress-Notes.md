@@ -15,6 +15,17 @@ Features
 Bug Fixes
 <ul>
 <li>
+Archive
+<ul>
+<li>
+Fixed a bug caused by trying to open some archived logs
+</li>
+<li>
+Save log action now will create a dir if not already created
+</li>
+</ul>
+</li>
+<li>
 Fixed theme preview windows not loading correctly
 </li>
 </ul>
