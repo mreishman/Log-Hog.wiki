@@ -26,6 +26,9 @@ Archive
 Fixed a bug caused by trying to open some archived logs
 </li>
 <li>
+Delete of tmp saved archived logs works correctly now
+</li>
+<li>
 Save log action now will create a dir if not already created
 </li>
 <li>
