@@ -10,6 +10,9 @@ Features
 Added setting for notification count in browser window title
 </li>
 <li>
+Added options to hide or show file link errors
+</li>
+<li>
 Removed view files advanced action
 </li>
 <li>
@@ -51,6 +54,9 @@ removed unused setting for max preview height
 </li>
 <li>
 Fixed grouping display of settings in mobile view
+</li>
+<li>
+File errors should not show line count anymore
 </li>
 </ul>
 </li>
