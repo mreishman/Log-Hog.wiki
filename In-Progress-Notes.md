@@ -15,6 +15,9 @@ Removed view files advanced action
 <li>
 Added progress bar to the delete old files page
 </li>
+<li>
+More small settings changes
+</li>
 </ul>
 </li>
 <li>
@@ -45,6 +48,9 @@ Moved title flash to notifications section. Will flash title when notification i
 </li>
 <li>
 removed unused setting for max preview height
+</li>
+<li>
+Fixed grouping display of settings in mobile view
 </li>
 </ul>
 </li>
