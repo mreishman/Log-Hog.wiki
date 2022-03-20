@@ -7,9 +7,6 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
-Save format of backup logs is now json
-</li>
-<li>
 Added setting for notification count in browser window title
 </li>
 <li>
@@ -27,7 +24,7 @@ Bug Fixes
 Archive
 <ul>
 <li>
-Fixed a bug caused by trying to open some archived logs
+Fixed a bug caused by trying to open some archived logs by changing save format to json
 </li>
 <li>
 Delete of tmp saved archived logs works correctly now
