@@ -12,6 +12,12 @@ Save format of backup logs is now json
 <li>
 Added setting for notification count in browser window title
 </li>
+<li>
+Removed view files advanced action
+</li>
+<li>
+Added progress bar to the delete old files page
+</li>
 </ul>
 </li>
 <li>
