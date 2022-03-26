@@ -58,6 +58,9 @@ Fixed grouping display of settings in mobile view
 <li>
 File errors should not show line count anymore
 </li>
+<li>
+Fixed bug where external settings page would show settings tabs that were disabled on initial load
+</li>
 </ul>
 </li>
 </ul>
