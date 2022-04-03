@@ -11,10 +11,18 @@ Features
 Removed Addons
 </li>
 <li>
+Settings
+<ul>
+<li>
 Added example log in settings to see style changes in real time
 </li>
 <li>
 Added option to bold timestamps in logs
+</li>
+<li>
+Added option to change right padding of timestamps in logs
+</li>
+</ul>
 </li>
 </ul>
 </li>
