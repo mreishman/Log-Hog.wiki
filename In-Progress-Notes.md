@@ -10,6 +10,9 @@ Features
 <li>
 Added example log in settings to see style changes in real time
 </li>
+<li>
+Added option to bold timestamps in logs
+</li>
 </ul>
 </li>
 <li>
