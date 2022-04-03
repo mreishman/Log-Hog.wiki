@@ -1,6 +1,28 @@
 Below are the notes for the current versions of Log-Hog that are in progress. 
 
 
+## Version Num
+
+<ul>
+<li>
+Features
+<ul>
+<li>
+...
+</li>
+</ul>
+</li>
+<li>
+Bug Fixes
+<ul>
+<li>
+Fixed style bug where log line padding had a minimum height of 2
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 # Template 
 
