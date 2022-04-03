@@ -8,6 +8,9 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
+Removed Addons
+</li>
+<li>
 Added example log in settings to see style changes in real time
 </li>
 <li>
