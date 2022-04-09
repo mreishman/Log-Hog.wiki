@@ -36,6 +36,9 @@ Bug Fixes
 Fixed style bug where log line padding had a minimum height of 2
 </li>
 <li>
+Fixed style bug where timestamp padding was not being applied on lower resolutions below breakpoint
+</li>
+<li>
 Proper warning message for if not enough space to install update
 </li>
 </ul>
