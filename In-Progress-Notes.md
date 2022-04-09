@@ -54,6 +54,9 @@ Fixed bug where if date text format was disabled it would return undefined
 <li>
 Proper warning message for if not enough space to install update
 </li>
+<li>
+Fixed bug with global config update logic
+</li>
 </ul>
 </li>
 </ul>
