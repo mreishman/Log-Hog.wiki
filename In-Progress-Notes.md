@@ -32,6 +32,9 @@ Bug Fixes
 <li>
 Fixed style bug where log line padding had a minimum height of 2
 </li>
+<li>
+Proper warning message for if not enough space to install update
+</li>
 </ul>
 </li>
 </ul>
