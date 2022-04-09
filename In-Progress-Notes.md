@@ -22,6 +22,9 @@ Added option to bold timestamps in logs
 <li>
 Added option to change right padding of timestamps in logs
 </li>
+<li>
+Added right click links to about page to match settings
+</li>
 </ul>
 </li>
 </ul>
