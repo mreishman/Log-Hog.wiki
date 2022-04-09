@@ -14,7 +14,10 @@ Removed Addons
 Settings
 <ul>
 <li>
-Added example log in settings to see style changes in real time
+Added example log in settings to see style changes in real time for main style changes
+</li>
+<li>
+Added example timestamp in settings to see style changes in real time for log date text format settings
 </li>
 <li>
 Added option to bold timestamps in logs
