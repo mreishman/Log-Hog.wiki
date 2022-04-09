@@ -36,14 +36,21 @@ Added right click links to about page to match settings
 Bug Fixes
 <ul>
 <li>
+Log Formatting
+<ul>
+<li>
 Fixed style bug where log line padding had a minimum height of 2
 </li>
 <li>
 Fixed style bug where timestamp padding was not being applied on lower resolutions below the breakpoint
 </li>
 <li>
+Fixed bug with 12 hour format in timestamp custom formatting
+</li>
+<li>
 Fixed bug where if date text format was disabled it would return undefined
 </li>
+</ul>
 <li>
 Proper warning message for if not enough space to install update
 </li>
