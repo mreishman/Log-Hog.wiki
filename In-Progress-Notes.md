@@ -60,6 +60,9 @@ Proper warning message for if not enough space to install update
 <li>
 Fixed bug with global config update logic
 </li>
+<li>
+Fixed a bug where closing out of full screen menu would not close out of currently open menu for next re open
+</li>
 </ul>
 </li>
 </ul>
