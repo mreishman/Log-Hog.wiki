@@ -42,6 +42,9 @@ Bug Fixes
 Log Formatting
 <ul>
 <li>
+Fixed timestamp bug with magento 2.4 default logs having nanoseconds and timezone modifier
+</li>
+<li>
 Fixed style bug where log line padding had a minimum height of 2
 </li>
 <li>
