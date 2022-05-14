@@ -56,6 +56,9 @@ Fixed bug with 12 hour format in timestamp custom formatting
 <li>
 Fixed bug where if date text format was disabled it would return undefined
 </li>
+<li>
+Fixed bug where blank links in report would be incorrectly formatted
+</li>
 </ul>
 <li>
 Proper warning message for if not enough space to install update
