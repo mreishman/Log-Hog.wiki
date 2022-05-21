@@ -57,7 +57,7 @@ Fixed bug where if date text format was disabled it would return undefined
 Fixed bug where blank links in report would be incorrectly formatted
 </li>
 <li>
-Fixed a bug where timestamps would be grouped pre-format making it look like it was not working. Added setting to use old logic if prefered
+Fixed a bug where timestamps would be grouped pre-format making it look like it was not working. Added setting to use old logic if preferred
 </li>
 </ul>
 <li>
