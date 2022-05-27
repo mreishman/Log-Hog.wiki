@@ -22,6 +22,14 @@ Report spacing in notification preview fixed
 </li>
 </ul>
 </li>
+<li>
+Settings
+<ul>
+<li>
+Fixed bug causing example of main styles not to show up
+</li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
