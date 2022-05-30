@@ -29,7 +29,7 @@ Settings
 Fixed bug causing example of main styles not to show up
 </li>
 <li>
-Fixed a bug where hh12 would show up as hh in custom timestamp settings
+Fixed a bug where hh12 would show up as hh in custom timestamp settings on initial page load
 </li>
 </ul>
 </li>
