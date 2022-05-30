@@ -31,6 +31,9 @@ Fixed bug causing example of main styles not to show up
 <li>
 Fixed a bug where hh12 would show up as hh in custom timestamp settings on initial page load
 </li>
+<li>
+Fixed update of timestamp in settings not updating for some options
+</li>
 </ul>
 </li>
 </ul>
