@@ -7,7 +7,7 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
-...
+Small settings layout changes
 </li>
 </ul>
 </li>
@@ -27,6 +27,9 @@ Settings
 <ul>
 <li>
 Fixed bug causing example of main styles not to show up
+</li>
+<li>
+Fixed a bug where hh12 would show up as hh in custom timestamp settings
 </li>
 </ul>
 </li>
