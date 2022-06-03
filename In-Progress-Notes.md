@@ -20,6 +20,12 @@ Notifications
 <li>
 Report spacing in notification preview fixed
 </li>
+<li>
+New lines being added to a previous notification would duplicate old notification content 
+</li>
+<li>
+Incorrect formatting for some reports in newly merged notifications
+</li>
 </ul>
 </li>
 <li>
