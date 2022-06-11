@@ -29,6 +29,14 @@ Incorrect formatting for some reports in newly merged notifications
 </ul>
 </li>
 <li>
+Filters
+<ul>
+<li>
+Closing out of filter in main nav will clear filter text (option to not clear in settings)
+</li>
+</ul>
+</li>
+<li>
 Settings
 <ul>
 <li>
