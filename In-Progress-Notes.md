@@ -22,7 +22,14 @@ Added option to speed up visible loading of logs by adding number of lines to un
 Bug Fixes
 <ul>
 <li>
-...
+<li>
+Settings
+<ul>
+<li>
+Log Loading Poll Display Type settings save issue fixed
+</li>
+</ul>
+</li>
 </li>
 </ul>
 </li>
