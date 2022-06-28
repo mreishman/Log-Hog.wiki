@@ -12,6 +12,9 @@ Features
 Linked Files
 <ul>
 <li>
+Added settings for file path alternatives. I.E. if the file path in the log does not match the file path mounted in the loghog container
+</li>
+<li>
 File path is now on a seperate line above file content with option to keep original settings
 </li>
 </ul>
