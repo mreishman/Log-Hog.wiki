@@ -9,6 +9,14 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
+Linked Files
+<ul>
+<li>
+File path is now on a seperate line above file content with option to keep original settings
+</li>
+</ul>
+</li>
+<li>
 Settings
 <ul>
 <li>
