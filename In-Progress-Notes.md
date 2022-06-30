@@ -33,6 +33,13 @@ Added option to speed up visible loading of logs by adding number of lines to un
 Bug Fixes
 <ul>
 <li>
+Linked Files
+<ul>
+<li>
+Lines where there are multiple file references per line now show linked files correctly
+</li>
+</ul>
+</li>
 <li>
 Settings
 <ul>
@@ -40,7 +47,6 @@ Settings
 Log Loading Poll Display Type settings save issue fixed
 </li>
 </ul>
-</li>
 </li>
 </ul>
 </li>
