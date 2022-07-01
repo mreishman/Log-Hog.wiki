@@ -17,6 +17,9 @@ Added settings for file path alternatives. I.E. if the file path in the log does
 <li>
 File path is now on a seperate line above file content with option to keep original settings
 </li>
+<li>
+Copy button to quickly copy file path (only works if in secure mode)
+</li>
 </ul>
 </li>
 <li>
