@@ -38,6 +38,9 @@ Linked Files
 <li>
 Lines where there are multiple file references per line now show linked files correctly
 </li>
+<li>
+Fixed bug where first line of linked files would have incorrect padding
+</li>
 </ul>
 </li>
 <li>
