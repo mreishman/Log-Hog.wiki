@@ -15,6 +15,9 @@ Linked Files
 Added settings for file path alternatives. I.E. if the file path in the log does not match the file path mounted in the loghog container
 </li>
 <li>
+Added second setting for display of alternitive file paths in logs to match external paths
+</li>
+<li>
 File path is now on a seperate line above file content with option to keep original settings
 </li>
 <li>
