@@ -9,6 +9,9 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 Features
 <ul>
 <li>
+Log Formatting
+<ul>
+<li>
 Linked Files
 <ul>
 <li>
@@ -22,6 +25,16 @@ File path is now on a seperate line above file content with option to keep origi
 </li>
 <li>
 Copy button to quickly copy file path (only works if in secure mode)
+</li>
+</ul>
+</li>
+<li>
+Json Formatting
+<ul>
+<li>
+Button to show unformatted version of json
+</li>
+</ul>
 </li>
 </ul>
 </li>
