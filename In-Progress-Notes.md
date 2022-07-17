@@ -2,7 +2,7 @@ Below are the notes for the current versions of Log-Hog that are in progress.
 
 
 
-## Next
+## 8.5
 
 <ul>
 <li>
