@@ -16,7 +16,7 @@ Features
 Bug Fixes
 <ul>
 <li>
-...
+Fixed upgrade config files
 </li>
 </ul>
 </li>
