@@ -18,6 +18,9 @@ Bug Fixes
 <li>
 Fixed upgrade config files
 </li>
+<li>
+Fixed bug with error page redirect when js file does not load on index correctly
+</li>
 </ul>
 </li>
 </ul>
