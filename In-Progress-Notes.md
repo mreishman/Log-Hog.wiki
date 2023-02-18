@@ -18,6 +18,9 @@ Bug Fixes
 <li>
 Fixed js error on resize when no logs are present
 </li>
+<li>
+Upgrade script negative number causing an error when going back a version. Still will cause config issues depending on changes, and reverting versions is not fully supported if the local config file is not deleted first
+</li>
 </ul>
 </li>
 </ul>
